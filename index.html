@@ -3,197 +3,417 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hashaam Shahid — WhatsApp &amp; back-office automation</title>
-<meta name="description" content="I automate Pakistani businesses on WhatsApp and in the back office — order bots, reporting, and the manual work that eats your team's day.">
-<meta property="og:title" content="Hashaam Shahid — WhatsApp &amp; back-office automation">
-<meta property="og:description" content="Order bots, automated reporting, and the manual work that eats your team's day. Fixed scope, fixed price.">
+<title>Hashaam Shahid — Scaling Games | UA, Production &amp; Operations</title>
+<meta name="description" content="Hashaam Shahid scales hybrid-casual game portfolios through UA and publishing partnerships, builds games across PC, mobile and web, and runs the operations behind them.">
+<meta property="og:title" content="Hashaam Shahid — Scaling Games">
+<meta property="og:description" content="UA and publishing partnerships, game production, and the operations that hold a studio together.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#080C12">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
+<meta property="og:url" content="https://hashaamshahid.com/">
+<meta name="theme-color" content="#08182B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,4 92,28 92,72 50,96 8,72 8,28' fill='%230E2946' stroke='%2338BDF8' stroke-width='7'/%3E%3Ctext x='50' y='63' font-family='Arial' font-weight='900' font-size='34' text-anchor='middle' fill='%23F8FAFC'%3EHS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Sora:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/style.css">
-<style>.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/hud.css">
 </head>
 <body>
 
-<div class="progress" id="progress"></div>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav id="nav">
-  <div class="wrap navin">
-    <a class="logo" href="/"><i></i>HASHAAM SHAHID</a>
-    <div class="navlinks">
-      <a href="/">Main</a>
-      <a href="/casestudies">Case Studies</a>
-      <a href="/pricing">Pricing</a>
-      <a href="/about">About</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </div>
-</nav>
+<!-- Background layers: depth gradient, hex grid, animated circuit traces -->
+<div class="bg bg-depth" aria-hidden="true"></div>
+<div class="bg bg-hex" aria-hidden="true"></div>
+<div class="bg bg-circuit" aria-hidden="true">
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <path id="c1" d="M0 120 H220 L260 160 H520"/>
+      <path id="c2" d="M1440 210 H1180 L1140 250 H960 L930 280"/>
+      <path id="c3" d="M0 640 H140 L180 600 H360"/>
+      <path id="c4" d="M1440 720 H1250 L1210 760 H1060"/>
+      <path id="c5" d="M300 900 V820 L340 780 H460"/>
+      <path id="c6" d="M1100 0 V70 L1140 110 H1280"/>
+      <path id="c7" d="M60 380 H110 L150 420 V520"/>
+      <path id="c8" d="M1380 430 H1330 L1290 470 V560"/>
+    </defs>
+    <g>
+      <use href="#c1" class="trace"/><use href="#c2" class="trace"/><use href="#c3" class="trace"/><use href="#c4" class="trace"/>
+      <use href="#c5" class="trace"/><use href="#c6" class="trace"/><use href="#c7" class="trace"/><use href="#c8" class="trace"/>
+    </g>
+    <g>
+      <circle class="trace-node" cx="520" cy="160" r="4"/><circle class="trace-node" cx="930" cy="280" r="4"/>
+      <circle class="trace-node" cx="360" cy="600" r="4"/><circle class="trace-node" cx="1060" cy="760" r="4"/>
+      <circle class="trace-node" cx="460" cy="780" r="4"/><circle class="trace-node" cx="1280" cy="110" r="4"/>
+      <circle class="trace-node" cx="150" cy="520" r="4"/><circle class="trace-node" cx="1290" cy="560" r="4"/>
+    </g>
+    <g>
+      <use href="#c1" class="pulse"/><use href="#c2" class="pulse"/><use href="#c4" class="pulse"/>
+      <use href="#c5" class="pulse"/><use href="#c6" class="pulse"/><use href="#c3" class="pulse"/>
+    </g>
+  </svg>
+</div>
 
-<header class="hero haswide">
-  <canvas id="grid3d" aria-hidden="true"></canvas>
-  <div class="wrap herogrid">
-    <div class="herotext">
-    <p class="eyebrow">Automation &amp; AI systems</p>
-    <h1><span class="ln">Your business</span><span class="ln">already runs on</span><span class="ln">WhatsApp. Make it</span><span class="ln flame">run itself.</span></h1>
-    <p class="lead">Orders, enquiries and follow-ups sitting in one person's inbox until they get to them. I build the systems that handle that traffic automatically &mdash; and the back-office automations that stop your team retyping the same data three times.</p>
-    <div class="cta">
-      <a class="btn" href="https://wa.me/923009100171?text=Hi%20Hashaam%20%E2%80%94%20I%27d%20like%20to%20talk%20about%20automating%20something%20in%20my%20business." target="_blank" rel="noopener">Message me on WhatsApp</a>
-      <a class="btn ghost" href="/casestudies">See what I&rsquo;ve built</a>
+<div class="page">
+
+  <!-- ================================================================
+       HUD BAR — brand, chapter navigation, SFX toggle, XP progress
+       ================================================================ -->
+  <header class="hud" id="hud">
+    <div class="wrap hud-row">
+      <a class="brand" href="#briefing"><i aria-hidden="true"></i>HASHAAM.SHAHID <span>// SYS.2026</span></a>
+      <nav class="hud-nav" id="hudnav" aria-label="Chapters">
+        <a href="#briefing" class="is-unlocked is-current"><span class="lv">LVL 01</span> BRIEFING</a>
+        <a href="#questlog"><span class="lv">LVL 02</span> QUEST LOG</a>
+        <a href="#arsenal"><span class="lv">LVL 03</span> ARSENAL</a>
+        <a href="#skilltree"><span class="lv">LVL 04</span> SKILL TREE</a>
+        <a href="#comms"><span class="lv">LVL 05</span> COMMS</a>
+      </nav>
+      <div class="hud-tools">
+        <span class="ach-count" id="achCount">ACH <b>0</b>/5</span>
+        <button class="hud-btn" id="sfxBtn" type="button" aria-pressed="false">SFX: OFF</button>
+        <button class="hud-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="hudnav">MENU</button>
+      </div>
     </div>
-    <p class="avail"><i></i> Taking on first automation clients now &mdash; early pricing reflects that</p>
+    <div class="wrap xp-row" aria-hidden="true">
+      <span class="xp-lvl" id="xpLvl">LVL 01 // BRIEFING</span>
+      <div class="xp-track" id="xpTrack"><div class="xp-fill" id="xpFill"></div></div>
+      <span class="xp-num" id="xpNum">XP <b>0000</b>/1000</span>
     </div>
-      <div class="phonewrap">
-        <div class="phone" data-phone>
-          <div class="notch"></div>
-          <div class="screen">
-            <div class="wahead">
-              <span class="waback">&lsaquo;</span>
-              <span class="waav">AD</span>
-              <span class="wameta">
-                <span class="waname">ABC Dental</span>
-                <span class="wastat"><i></i>online</span>
-              </span>
-            </div>
-            <div class="wabody" id="chat">
-              <span class="daystamp">TODAY</span>
-            </div>
-            <div class="wafoot">
-              <span class="wafield">Message</span>
-              <span class="wasend">&#10148;</span>
-            </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================================================================
+         LVL 01 — BRIEFING: hero command deck
+         ================================================================ -->
+    <section id="briefing" class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="status-pill ch"><span class="dot" aria-hidden="true"></span>STATUS: OPEN FOR UA PARTNERSHIPS &amp; EXECUTIVE ROLES</p>
+          <h1 id="hero-title"><span>HASHAAM</span><span>SHAHID</span></h1>
+          <p class="subhead">Enroute to innovation &mdash; Scaling Games</p>
+          <p class="summary">I scale hybrid-casual game portfolios &mdash; leading the user acquisition and business development partnerships that put the right titles in front of players &mdash; and I build games across PC, mobile and web. Underneath both sits six years of operations: the dashboards, pipelines and systems that let a small studio move like a large one.</p>
+          <div class="ctas">
+            <a class="btn btn-primary ch" href="#comms" data-cta="contact">[ INITIATE MISSION // CONTACT ]</a>
+            <a class="btn btn-ghost ch" href="#questlog">[ EXPLORE QUEST LOG ]</a>
+          </div>
+          <div class="stats">
+            <div class="stat ch"><p class="stat-v" data-count="12" data-suffix="+">12+</p><p class="stat-l">Titles in studio portfolio</p></div>
+            <div class="stat ch"><p class="stat-v" data-count="700" data-suffix="+">700+</p><p class="stat-l">Cohort builders scaled</p></div>
+            <div class="stat ch"><p class="stat-v word" data-decode="MULTI-PLATFORM">MULTI-PLATFORM</p><p class="stat-l">PC, mobile &amp; web</p></div>
           </div>
         </div>
-        <p class="phonecap">Example conversation. Every reply after Alisa&rsquo;s first message was <b>automatic</b>.</p>
+
+        <div class="hero-visual">
+          <div class="rig">
+            <svg class="ring ring-a" viewBox="0 0 400 400" aria-hidden="true"><circle class="r1" cx="200" cy="200" r="196"/><circle class="r2" cx="200" cy="200" r="182"/></svg>
+            <svg class="ring ring-b" viewBox="0 0 400 400" aria-hidden="true"><circle class="r3" cx="200" cy="200" r="166"/><circle class="r4" cx="200" cy="200" r="154"/></svg>
+
+            <div class="hexframe">
+              <div class="hexclip">
+                <!-- ==========================================================
+                     PORTRAIT: drop your cel-shaded portrait at /assets/portrait.png
+                     Best results: about 800 x 920 px, subject centred, with a
+                     transparent or #0E2946 background so it blends into the frame.
+                     Until the file exists, the HS monogram below shows instead.
+                     ========================================================== -->
+                <img src="/assets/portrait.png" alt="Portrait of Hashaam Shahid" width="800" height="920"
+                     onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                <div class="portrait-fallback" hidden aria-hidden="true">HS<small>OPERATOR</small></div>
+                <span class="scan" aria-hidden="true"></span>
+              </div>
+              <svg class="hexline" viewBox="0 0 86.6 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="43.3,0.8 85.8,25.4 85.8,74.6 43.3,99.2 0.8,74.6 0.8,25.4"/></svg>
+            </div>
+
+            <span class="badge ch b1"><i aria-hidden="true"></i>UA &amp; BD LEAD</span>
+            <span class="badge ch b2"><i aria-hidden="true"></i>GAME PRODUCER</span>
+            <span class="badge ch b3"><i aria-hidden="true"></i>OPS ARCHITECT</span>
+          </div>
+        </div>
       </div>
-  </div>
-</header>
+    </section>
 
-<section id="try" class="wrap">
-  <div class="sechead" data-anim>
-    <p class="eyebrow">Try it yourself</p>
-    <h2>Ask a dental clinic something. Right now.</h2>
-    <p>This is a working bot, not a video. Type a real question &mdash; timings, prices, where they are &mdash; or ask it to book you in. It answers from the clinic&rsquo;s own information, the way yours would answer from yours.</p>
-  </div>
+    <!-- ================================================================
+         LVL 02 — QUEST LOG: featured missions
+         Card text lives here; the briefing detail is in MISSIONS in hud.js
+         ================================================================ -->
+    <section id="questlog" class="sec" aria-labelledby="quest-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="sec-lvl">LVL 02 // QUEST LOG</p>
+          <h2 id="quest-title">Featured Missions</h2>
+          <p>Five operations across game scaling, development and ecosystem building. Open any mission for the full tactical briefing.</p>
+        </div>
 
-  <div class="trybox">
-    <div class="chatpanel" data-anim>
-      <div class="wahead">
-        <span class="waback">&lsaquo;</span>
-        <span class="waav" style="background:linear-gradient(145deg,#2AD3A5,#0E8C6C)">SD</span>
-        <span class="wameta">
-          <span class="waname">Smily Dental</span>
-          <span class="wastat"><i></i>online</span>
-        </span>
+        <div class="filters" role="group" aria-label="Filter missions">
+          <button class="filter ch" type="button" data-filter="all" aria-pressed="true">ALL MISSIONS</button>
+          <button class="filter ch" type="button" data-filter="ua" aria-pressed="false">GAME SCALING &amp; UA</button>
+          <button class="filter ch" type="button" data-filter="dev" aria-pressed="false">GAME DEV</button>
+          <button class="filter ch" type="button" data-filter="ops" aria-pressed="false">OPERATIONS &amp; VENTURES</button>
+        </div>
+        <p class="sr" id="filterStatus" aria-live="polite"></p>
+
+        <div class="missions">
+          <article class="mission ch" data-mission="msn-01" data-cat="ua">
+            <div class="m-top"><span class="m-id">MSN-01</span><span class="tag t-ua">UA &amp; GROWTH</span></div>
+            <h3>Hybrid-Casual Game Studio Scaling</h3>
+            <p class="m-sum">Co-leading business development and User Acquisition (UA) partnership outreach for a 12-title portfolio of RPG and puzzle games.</p>
+            <ul class="chips"><li>12+ Titles</li><li>Publisher &amp; UA Partner Pipeline</li><li>Global Scaling</li></ul>
+            <button class="m-open" type="button" aria-haspopup="dialog">OPEN BRIEFING<span class="sr">: Hybrid-Casual Game Studio Scaling</span> <span aria-hidden="true">&#9656;</span></button>
+          </article>
+
+          <article class="mission ch" data-mission="msn-02" data-cat="dev">
+            <div class="m-top"><span class="m-id">MSN-02</span><span class="tag t-dev">GAME DEV</span></div>
+            <h3>Hollow Echoes (PC Steam Title)</h3>
+            <p class="m-sum">Concept, atmospheric world-building, and development of a post-war psychological horror experience built for PC/Steam.</p>
+            <ul class="chips"><li>Unity Engine</li><li>Narrative &amp; Environment Design</li><li>Steam Pipeline</li></ul>
+            <button class="m-open" type="button" aria-haspopup="dialog">OPEN BRIEFING<span class="sr">: Hollow Echoes</span> <span aria-hidden="true">&#9656;</span></button>
+          </article>
+
+          <article class="mission ch" data-mission="msn-03" data-cat="dev">
+            <div class="m-top"><span class="m-id">MSN-03</span><span class="tag t-dev">GAME DEV</span></div>
+            <h3>Casual Pegboard &amp; Arcade Prototypes</h3>
+            <p class="m-sum">Rapid development of tactile mobile pegboard puzzle mechanics and web-playable light-gun arcade experiences.</p>
+            <ul class="chips"><li>Custom 2D/3D Sprite Pipelines</li><li>High-Retention Core Loops</li></ul>
+            <button class="m-open" type="button" aria-haspopup="dialog">OPEN BRIEFING<span class="sr">: Casual Pegboard and Arcade Prototypes</span> <span aria-hidden="true">&#9656;</span></button>
+          </article>
+
+          <article class="mission ch" data-mission="msn-04" data-cat="ops">
+            <div class="m-top"><span class="m-id">MSN-04</span><span class="tag t-ops">OPERATIONS</span></div>
+            <h3>Gaming &amp; Animation Ecosystem Operations (CEGA)</h3>
+            <p class="m-sum">Engineered centralized operational dashboards, application reconciliation systems, and incubation/training workflows.</p>
+            <ul class="chips"><li>727+ Validated Builders</li><li>Live Analytics Dashboards</li><li>Zero-Friction Ops</li></ul>
+            <button class="m-open" type="button" aria-haspopup="dialog">OPEN BRIEFING<span class="sr">: CEGA ecosystem operations</span> <span aria-hidden="true">&#9656;</span></button>
+          </article>
+
+          <article class="mission ch" data-mission="msn-05" data-cat="ops">
+            <div class="m-top"><span class="m-id">MSN-05</span><span class="tag t-ven">VENTURES</span></div>
+            <h3>Multi-Venture Digital &amp; E-Commerce Growth</h3>
+            <p class="m-sum">Full-stack storefront deployment, conversion tracking (gtag.js), and paid acquisition campaigns across multiple commercial brands.</p>
+            <ul class="chips"><li>Meta &amp; Google Ads</li><li>End-to-End Funnel Architecture</li></ul>
+            <button class="m-open" type="button" aria-haspopup="dialog">OPEN BRIEFING<span class="sr">: Multi-Venture Digital and E-Commerce Growth</span> <span aria-hidden="true">&#9656;</span></button>
+          </article>
+        </div>
       </div>
-      <div class="chatlog" id="botlog" role="log" aria-live="polite" aria-label="Conversation with the Smily Dental demo bot"></div>
-      <div class="botchips" id="botchips">
-        <button type="button" data-q="What are your timings?">What are your timings?</button>
-        <button type="button" data-q="How much is a cleaning?">How much is a cleaning?</button>
-        <button type="button" data-q="Are you open on Sunday?">Open on Sunday?</button>
-        <button type="button" data-q="Where are you located?">Where are you?</button>
-        <button type="button" data-q="I want to book an appointment">Book an appointment</button>
-        <button type="button" data-q="I have bad tooth pain">I have tooth pain</button>
+    </section>
+
+    <!-- ================================================================
+         LVL 03 — ARSENAL: tactical loadouts
+         ================================================================ -->
+    <section id="arsenal" class="sec" aria-labelledby="arsenal-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="sec-lvl">LVL 03 // ARSENAL</p>
+          <h2 id="arsenal-title">Tactical Loadout</h2>
+          <p>The modules I equip for each kind of mission. Switch loadouts to see what each one carries.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Loadouts">
+          <button class="tab" role="tab" type="button" id="tab-game" aria-controls="panel-game" aria-selected="true" tabindex="0"><span class="n">01</span>GAME &amp; CREATIVE STACK</button>
+          <button class="tab" role="tab" type="button" id="tab-ops" aria-controls="panel-ops" aria-selected="false" tabindex="-1"><span class="n">02</span>OPERATIONS &amp; DATA</button>
+          <button class="tab" role="tab" type="button" id="tab-growth" aria-controls="panel-growth" aria-selected="false" tabindex="-1"><span class="n">03</span>GROWTH &amp; WEB</button>
+        </div>
+
+        <div class="arsenal-panel" role="tabpanel" id="panel-game" aria-labelledby="tab-game">
+          <div class="loadout show">
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">UN</span><div><p class="mod-type">ENGINE</p><h3 class="mod-name">Unity</h3><p class="mod-desc">Production and prototyping across PC, mobile and web builds.</p><p class="equipped">EQUIPPED</p></div></div>
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">GD</span><div><p class="mod-type">SYSTEMS</p><h3 class="mod-name">Game Design &amp; Economy</h3><p class="mod-desc">Progression curves, currencies and sinks, tuned against live retention data.</p><p class="equipped">EQUIPPED</p></div></div>
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">UA</span><div><p class="mod-type">GROWTH</p><h3 class="mod-name">UA &amp; Publishing Strategy</h3><p class="mod-desc">Partner pipelines, CPI economics, and deciding which titles earn the spend.</p><p class="equipped">EQUIPPED</p></div></div>
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">AI</span><div><p class="mod-type">PIPELINE</p><h3 class="mod-name">AI Art &amp; Prompt Pipelines</h3><p class="mod-desc">Generated art sets assembled into production-ready UI, icons and store assets.</p><p class="equipped">EQUIPPED</p></div></div>
+          </div>
+        </div>
+
+        <div class="arsenal-panel" role="tabpanel" id="panel-ops" aria-labelledby="tab-ops" hidden>
+          <div class="loadout">
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">SA</span><div><p class="mod-type">CORE</p><h3 class="mod-name">Systems Architecture</h3><p class="mod-desc">Processes designed to keep running without the person who built them.</p><p class="equipped">EQUIPPED</p></div></div>
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">ED</span><div><p class="mod-type">INTEL</p><h3 class="mod-name">Executive Dashboards</h3><p class="mod-desc">Leadership reporting that replaces ad-hoc updates with one live view.</p><p class="equipped">EQUIPPED</p></div></div>
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">KP</span><div><p class="mod-type">INTEL</p><h3 class="mod-name">KPI &amp; Cohort Analytics</h3><p class="mod-desc">D1/D3/D7 retention, LTV and eCPM by market across live game portfolios.</p><p class="equipped">EQUIPPED</p></div></div>
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">PA</span><div><p class="mod-type">CORE</p><h3 class="mod-name">Process Automation</h3><p class="mod-desc">Recurring manual work turned into scheduled pipelines that run on their own.</p><p class="equipped">EQUIPPED</p></div></div>
+          </div>
+        </div>
+
+        <div class="arsenal-panel" role="tabpanel" id="panel-growth" aria-labelledby="tab-growth" hidden>
+          <div class="loadout">
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">GA</span><div><p class="mod-type">PAID</p><h3 class="mod-name">Google Ads</h3><p class="mod-desc">Search and app campaigns, with budget reallocated on revenue-to-spend.</p><p class="equipped">EQUIPPED</p></div></div>
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">MA</span><div><p class="mod-type">PAID</p><h3 class="mod-name">Meta Ads Manager</h3><p class="mod-desc">Paid social acquisition and creative testing.</p><p class="equipped">EQUIPPED</p></div></div>
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">SH</span><div><p class="mod-type">COMMERCE</p><h3 class="mod-name">Shopify</h3><p class="mod-desc">Storefronts built, configured and deployed end to end.</p><p class="equipped">EQUIPPED</p></div></div>
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">CT</span><div><p class="mod-type">INTEL</p><h3 class="mod-name">Conversion Tracking</h3><p class="mod-desc">gtag.js events wired so every campaign is accountable for what it returns.</p><p class="equipped">EQUIPPED</p></div></div>
+            <div class="module ch"><span class="mod-icon" aria-hidden="true">JS</span><div><p class="mod-type">BUILD</p><h3 class="mod-name">HTML / JS Prototyping</h3><p class="mod-desc">Web-playable prototypes and interactive tools, shipped fast.</p><p class="equipped">EQUIPPED</p></div></div>
+          </div>
+        </div>
       </div>
-      <form class="botform" id="botform" autocomplete="off">
-        <label for="botinput" class="sr">Your message</label>
-        <input id="botinput" type="text" placeholder="Type a message&hellip;" maxlength="200">
-        <button type="submit" aria-label="Send message">&#10148;</button>
-      </form>
-    </div>
+    </section>
 
-    <div class="tryside" data-anim>
-      <h3>What just happened</h3>
-      <p>Every reply came from a small set of facts about the clinic &mdash; opening hours, price list, address, which dentist does what. No human was involved, and nothing you type leaves your browser.</p>
-      <ul class="trylist">
-        <li><span class="k">01</span><span><b>It reads what you meant</b>Ask &ldquo;kitna&rdquo;, &ldquo;how much&rdquo; or &ldquo;charges&rdquo; and you get the price list. Misspell it and it still understands.</span></li>
-        <li><span class="k">02</span><span><b>It sounds like a person</b>Short sentences, no menus, no &ldquo;press 1 for reception&rdquo;. It even mistypes occasionally and corrects itself.</span></li>
-        <li><span class="k">03</span><span><b>It finishes the job</b>Ask to book and it asks for a day, offers real slots, then confirms with the address and how to cancel.</span></li>
-        <li><span class="k">04</span><span><b>It knows when to stop</b>Ask something outside its knowledge and it says so, then tells you when a human will pick up. Guessing is what damages trust.</span></li>
-      </ul>
-      <p class="trynote">Built for this page, so it runs in your browser with a fixed set of answers. A real deployment sits on the official WhatsApp Business API, reads from your live calendar and price list, and hands over to your staff mid-conversation.</p>
-    </div>
-  </div>
-</section>
+    <!-- ================================================================
+         LVL 04 — SKILL TREE: three classes, twelve skill nodes
+         ================================================================ -->
+    <section id="skilltree" class="sec" aria-labelledby="tree-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="sec-lvl">LVL 04 // SKILL TREE</p>
+          <h2 id="tree-title">Class Specialisations</h2>
+          <p>Three classes, twelve skill nodes. Select a class to trace its branch, or any node for detail.</p>
+        </div>
 
-<section id="offers" class="wrap" style="padding-top:0">
-  <div class="sechead" data-anim>
-    <p class="eyebrow">What I build</p>
-    <h2>Three ways to stop doing it by hand</h2>
-    <p>Fixed scope, fixed price, agreed before anything starts. No hourly billing and no open-ended retainers until we both know the work is worth it. <a href="/pricing" style="color:var(--accent-ink)">See what runs on top &rarr;</a></p>
-  </div>
+        <div class="tree" id="tree">
+          <div class="core"><div class="core-node ch">HS // CORE<small>3 CLASSES &middot; 12 NODES</small></div></div>
 
-  <div class="offers">
-    <div class="offer tilt" data-tilt data-anim>
-      <div class="sheen"></div>
-      <span class="tag lift-sm">Start here</span>
-      <h3 class="lift-sm">Automation audit</h3>
-      <p class="what">One week. I sit with how your business actually runs, map every repeated task, and rank them by hours saved against cost to build.</p>
-      <p class="price"><b>From PKR 50,000</b><em>Credited in full against any build you commission</em></p>
-      <ul>
-        <li>Process map of where time is going</li>
-        <li>Ranked list of what to automate first</li>
-        <li>Fixed quote for each build</li>
-        <li>Yours to keep, even if you hire someone else</li>
-      </ul>
-      <a class="btn ghost" href="https://wa.me/923009100171?text=Hi%20Hashaam%20%E2%80%94%20I%27m%20interested%20in%20an%20automation%20audit." target="_blank" rel="noopener">Book an audit</a>
-    </div>
+          <div class="branches">
+            <div class="branch" data-class="a" data-desc="Growing a game portfolio from the business side: choosing which titles earn scale, securing the partners and spend behind them, and tuning monetisation so growth pays for itself.">
+              <button class="class-node ch" type="button" aria-pressed="false"><span class="cn-k">CLASS A</span><span class="cn-n">Game Scaling &amp; UA</span><span class="cn-c">4 SKILL NODES</span></button>
+              <ul class="skills">
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Deciding which titles in a portfolio deserve scale, and when to stop spending on the rest."><i aria-hidden="true"></i>Hybrid-Casual Portfolio Growth</button></li>
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Publisher and network relationships that put spend behind the right games."><i aria-hidden="true"></i>UA Partnerships</button></li>
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Rewarded, interstitial and banner frequency per DAU, plus IAP, tuned against retention rather than at its expense."><i aria-hidden="true"></i>Monetization</button></li>
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Pitch material that leads with data a partner can act on."><i aria-hidden="true"></i>Studio Pitching</button></li>
+              </ul>
+            </div>
 
-    <div class="offer feat tilt" data-tilt data-anim>
-      <div class="sheen"></div>
-      <span class="tag lift-sm">Most asked for</span>
-      <h3 class="lift-sm">WhatsApp order &amp; support bot</h3>
-      <p class="what">Your catalogue, order capture, confirmations and FAQs handled automatically &mdash; with a clean handover to a human the moment it matters.</p>
-      <p class="price"><b>From PKR 150,000</b><em>Plus monthly running cost &middot; official Meta API</em></p>
-      <ul>
-        <li>Built on the official WhatsApp Business API</li>
-        <li>Order capture straight into your sheet or system</li>
-        <li>Urdu and English replies</li>
-        <li>Human handover with full conversation context</li>
-        <li>30 days of tuning after launch</li>
-      </ul>
-      <a class="btn" href="https://wa.me/923009100171?text=Hi%20Hashaam%20%E2%80%94%20I%27d%20like%20a%20WhatsApp%20bot%20for%20my%20business." target="_blank" rel="noopener">Talk about a bot</a>
-    </div>
+            <div class="branch" data-class="b" data-desc="Building the games themselves: one Unity-based production line shipping to PC, mobile and web, with prototypes proving the fun before content gets funded.">
+              <button class="class-node ch" type="button" aria-pressed="false"><span class="cn-k">CLASS B</span><span class="cn-n">Game Production &amp; Tech</span><span class="cn-c">4 SKILL NODES</span></button>
+              <ul class="skills">
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Engine of choice across PC, mobile and web builds."><i aria-hidden="true"></i>Unity</button></li>
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="One studio shipping to three platforms without needing three separate teams."><i aria-hidden="true"></i>Web / Mobile / PC Pipelines</button></li>
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="From a mechanic idea to a playable test in days rather than months."><i aria-hidden="true"></i>Rapid Prototyping</button></li>
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Directing AI tools for code and art, and checking everything they produce before it ships."><i aria-hidden="true"></i>AI-Assisted Workflows</button></li>
+              </ul>
+            </div>
 
-    <div class="offer tilt" data-tilt data-anim>
-      <div class="sheen"></div>
-      <span class="tag lift-sm">Back office</span>
-      <h3 class="lift-sm">Workflow automation</h3>
-      <p class="what">The invisible work: invoices retyped into spreadsheets, reports rebuilt every Monday, leads copied between tools, approvals chased over phone.</p>
-      <p class="price"><b>From PKR 100,000</b><em>Priced per workflow, quoted after the audit</em></p>
-      <ul>
-        <li>Documents and invoices read automatically</li>
-        <li>Reports that build and send themselves</li>
-        <li>Your existing tools wired together</li>
-        <li>Written handover so your team can run it</li>
-      </ul>
-      <a class="btn ghost" href="https://wa.me/923009100171?text=Hi%20Hashaam%20%E2%80%94%20I%27d%20like%20to%20automate%20a%20back-office%20process." target="_blank" rel="noopener">Describe your process</a>
-    </div>
-  </div>
-</section>
+            <div class="branch" data-class="c" data-desc="The engine room: the systems, dashboards and paid acquisition that let a small team operate like a large one.">
+              <button class="class-node ch" type="button" aria-pressed="false"><span class="cn-k">CLASS C</span><span class="cn-n">Operations &amp; Growth</span><span class="cn-c">4 SKILL NODES</span></button>
+              <ul class="skills">
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Operations built to survive audits, handovers and growth."><i aria-hidden="true"></i>Systems Architecture</button></li>
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Live KPI views for leadership, partners and funders, in place of ad-hoc status updates."><i aria-hidden="true"></i>Analytics Dashboards</button></li>
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Paid acquisition measured on what it returns, not just what it reaches."><i aria-hidden="true"></i>Performance Marketing</button></li>
+                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Storefronts, funnels and conversion tracking across multiple brands."><i aria-hidden="true"></i>E-Commerce</button></li>
+              </ul>
+            </div>
+          </div>
 
-<div class="wrap">
-  <div class="contact" id="contact" data-anim>
-    <p class="eyebrow">Get started</p>
-    <h2>Tell me what your team does twice</h2>
-    <p>Message me with the one task that eats the most time in your week. I'll tell you straight whether it's worth automating, roughly what it would cost, and whether you need me at all.</p>
-    <div class="clist">
-      <a class="wa" href="https://wa.me/923009100171?text=Hi%20Hashaam%20%E2%80%94%20here%27s%20the%20task%20eating%20our%20time%3A" target="_blank" rel="noopener">WhatsApp &rarr; +92 300 9100171</a>
-      <a href="mailto:me@hashaamshahid.com">me@hashaamshahid.com</a>
-      <a href="https://www.linkedin.com/in/hsyz/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
-  <footer>
-    <span>&copy; 2026 HASHAAM SHAHID YOUSAFZAI &middot; ISLAMABAD</span>
-    <span><a href="https://www.linkedin.com/in/hsyz/" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="mailto:me@hashaamshahid.com">Email</a></span>
+          <div class="tree-detail ch" aria-live="polite">
+            <p class="td-k" id="tdK">CLASS A // CLASS ACTIVE</p>
+            <p class="td-n" id="tdN">Game Scaling &amp; UA</p>
+            <p class="td-d" id="tdD">Growing a game portfolio from the business side: choosing which titles earn scale, securing the partners and spend behind them, and tuning monetisation so growth pays for itself.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         LVL 05 — COMMS: contact terminal
+         ================================================================ -->
+    <section id="comms" class="sec" aria-labelledby="comms-title">
+      <span id="contact" class="anchor-alias" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="sec-lvl">LVL 05 // COMMS</p>
+          <h2 id="comms-title">Comms Terminal</h2>
+          <p>Open a channel for UA and publishing partnerships, game development collaborations, or executive and operations roles.</p>
+        </div>
+
+        <div class="comms-grid">
+          <div class="terminal ch">
+            <div class="term-bar"><span>UPLINK // COMMS-01</span><span class="open">CHANNEL OPEN</span></div>
+            <div class="term-body">
+              <div class="boot" id="boot" aria-hidden="true">
+                <div>&gt; establishing uplink ........ <span class="ok">OK</span></div>
+                <div>&gt; routing to me@hashaamshahid.com ... <span class="ok">OK</span></div>
+                <div>&gt; channel open. awaiting transmission</div>
+              </div>
+
+              <form id="commsForm" novalidate>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="f-name">NAME <b aria-hidden="true">*</b></label>
+                    <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+                  </div>
+                  <div class="field">
+                    <label for="f-org">ORGANIZATION / STUDIO</label>
+                    <input id="f-org" name="org" type="text" autocomplete="organization" placeholder="Studio or company">
+                  </div>
+                  <div class="field full">
+                    <label for="f-type">MISSION TYPE <b aria-hidden="true">*</b></label>
+                    <select id="f-type" name="type" required>
+                      <option value="">Select a mission type</option>
+                      <option>UA / Publishing Partnership</option>
+                      <option>Game Dev Collaboration</option>
+                      <option>Executive / Ops Role</option>
+                      <option>General Inquiry</option>
+                    </select>
+                  </div>
+                  <div class="field full">
+                    <label for="f-msg">MESSAGE <b aria-hidden="true">*</b></label>
+                    <textarea id="f-msg" name="message" rows="5" placeholder="What's the mission?" required></textarea>
+                  </div>
+                </div>
+                <div class="form-foot">
+                  <button class="btn btn-primary ch" type="submit">[ TRANSMIT ]</button>
+                  <p class="form-note">Opens your email app with this message ready to send.</p>
+                </div>
+                <p class="term-status" id="termStatus" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+
+          <aside class="intel ch" aria-label="Direct contact">
+            <h3>DIRECT LINE</h3>
+            <!-- CUSTOMIZE: the address itself is set in SITE.email at the top of /assets/hud.js -->
+            <a class="email" data-email="text" href="mailto:me@hashaamshahid.com">me@hashaamshahid.com</a>
+            <div class="copy-row"><button class="btn btn-ghost btn-sm ch" id="copyEmail" type="button">[ COPY EMAIL ]</button></div>
+            <p class="term-status" id="copyStatus" aria-live="polite"></p>
+            <div class="rule"></div>
+            <h3>FIELD LINKS</h3>
+            <!-- CUSTOMIZE: link URLs are set in SITE at the top of /assets/hud.js; empty ones stay hidden -->
+            <div class="links">
+              <a class="link-badge ch" data-link="linkedin" href="https://www.linkedin.com/in/hsyz/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm3 7v7h2.4v-7zm1.2-3.6a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zM11.5 10v7h2.4v-3.7c0-1 .5-1.7 1.4-1.7s1.2.6 1.2 1.6V17h2.4v-4.3c0-2-.9-3.1-2.7-3.1-1.1 0-1.9.5-2.3 1.2V10z" fill-rule="evenodd"/></svg>
+                LINKEDIN<span aria-hidden="true">&#8599;</span>
+              </a>
+              <a class="link-badge ch" data-link="steam" href="#" target="_blank" rel="noopener" hidden>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 7.5h9.6a5.2 5.2 0 0 1 4.8 7.2l-.7 1.7a2.4 2.4 0 0 1-4.1.5l-1.5-2H8.7l-1.5 2a2.4 2.4 0 0 1-4.1-.5l-.7-1.7a5.2 5.2 0 0 1 4.8-7.2zM6.4 10.6v1.3H5.1v1.7h1.3v1.3h1.7v-1.3h1.3v-1.7H8.1v-1.3zm9.9.1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm2.1 1.9a1 1 0 1 0 0 2 1 1 0 0 0 0-2z" fill-rule="evenodd"/></svg>
+                STEAM / PORTFOLIO<span aria-hidden="true">&#8599;</span>
+              </a>
+              <a class="link-badge ch" data-link="x" href="#" target="_blank" rel="noopener" hidden>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.3l4 5.5L16.9 4H20l-6.2 7.3L20.4 20h-4.3l-4.3-5.9L6.8 20H3.7l6.6-7.6z"/></svg>
+                X / SOCIALS<span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>&copy; 2026 HASHAAM SHAHID YOUSAFZAI // SYS.2026</span>
+    <span><a href="https://www.linkedin.com/in/hsyz/" target="_blank" rel="noopener">LINKEDIN</a> &middot; <a data-email href="mailto:me@hashaamshahid.com">EMAIL</a></span>
   </footer>
 </div>
 
-<script src="/site.js"></script>
-<script src="/bot.js"></script>
+<!-- Tactical mission briefing modal (filled from MISSIONS in hud.js) -->
+<dialog id="brief" class="brief" aria-labelledby="briefTitle">
+  <div class="brief-panel ch">
+    <div class="brief-head">
+      <p class="brief-kicker" id="briefKicker">TACTICAL MISSION BRIEFING</p>
+      <button class="btn btn-ghost btn-sm ch" id="briefClose" type="button">CLOSE &#10005;</button>
+    </div>
+    <div class="brief-scroll">
+      <div class="brief-title-row"><h3 id="briefTitle">Mission</h3><span class="tag" id="briefTag"></span></div>
+      <div class="brief-sec"><h4>OBJECTIVE</h4><p id="briefObjective"></p></div>
+      <div class="brief-sec"><h4>STRATEGY / EXECUTION</h4><ul class="brief-list" id="briefStrategy"></ul></div>
+      <div class="brief-sec"><h4>IMPACT METRICS</h4><div class="metric-grid" id="briefMetrics"></div></div>
+      <div class="brief-sec"><h4>TECH / TOOL STACK</h4><ul class="chips" id="briefStack"></ul></div>
+    </div>
+    <div class="brief-foot">
+      <button class="btn btn-ghost btn-sm ch" id="briefPrev" type="button">&#9666; PREV</button>
+      <span class="brief-pos" id="briefPos"></span>
+      <button class="btn btn-ghost btn-sm ch" id="briefNext" type="button">NEXT &#9656;</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<script src="/assets/hud.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 </body>
