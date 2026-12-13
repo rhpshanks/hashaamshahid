@@ -119,8 +119,7 @@ ul, ol, dl { margin: 0; padding: 0; }
 .btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--line-2); }
 .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
 .btn-sm { min-height: 40px; padding: 8px 14px; font-size: 14px; }
-.btn-meta { font-size: 11px; font-weight: 800; letter-spacing: 0.08em; padding: 2px 6px; border-radius: 5px; background: rgba(255, 255, 255, 0.2); }
-:root[data-theme="dark"] .btn-meta { background: rgba(0, 0, 0, 0.18); }
+.btn-meta { font-size: 11px; font-weight: 800; letter-spacing: 0.08em; padding: 2px 6px; border-radius: 5px; background: rgba(0, 0, 0, 0.2); }   /* darkens the button: 6.9:1 light, 6.1:1 dark */
 .text-link { font-family: var(--display); font-weight: 700; font-size: 15px; text-decoration: none; }
 .text-link:hover { text-decoration: underline; }
 
