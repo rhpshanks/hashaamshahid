@@ -1,0 +1,14 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/casestudies", "destination": "/", "permanent": true },
+    { "source": "/pricing", "destination": "/", "permanent": true },
+    { "source": "/about", "destination": "/", "permanent": true },
+    { "source": "/flow", "destination": "/", "permanent": true },
+    { "source": "/flow/:path*", "destination": "/", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/assets/img/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
+  ]
+}

@@ -3,417 +3,479 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hashaam Shahid — Scaling Games | UA, Production &amp; Operations</title>
-<meta name="description" content="Hashaam Shahid scales hybrid-casual game portfolios through UA and publishing partnerships, builds games across PC, mobile and web, and runs the operations behind them.">
-<meta property="og:title" content="Hashaam Shahid — Scaling Games">
-<meta property="og:description" content="UA and publishing partnerships, game production, and the operations that hold a studio together.">
-<meta property="og:type" content="website">
+<title>Hashaam Shahid Yousafzai — Game Producer, LiveOps &amp; Game Economy</title>
+<meta name="description" content="Studio Head and game producer with 6+ years in mobile F2P: LiveOps, level-funnel optimisation and game economy design. Took Sword Knight: Puzzle War from 9.4% to 40.7% D1 retention in three builds.">
+<link rel="canonical" href="https://hashaamshahid.com/">
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Hashaam Shahid Yousafzai">
+<meta property="og:title" content="Hashaam Shahid Yousafzai — Game Producer, LiveOps &amp; Game Economy">
+<meta property="og:description" content="D1 retention 9.4% → 40.7% in three builds on Sword Knight: Puzzle War. 6+ years in mobile F2P production, LiveOps and game economy design.">
 <meta property="og:url" content="https://hashaamshahid.com/">
-<meta name="theme-color" content="#08182B">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,4 92,28 92,72 50,96 8,72 8,28' fill='%230E2946' stroke='%2338BDF8' stroke-width='7'/%3E%3Ctext x='50' y='63' font-family='Arial' font-weight='900' font-size='34' text-anchor='middle' fill='%23F8FAFC'%3EHS%3C/text%3E%3C/svg%3E">
+<meta property="og:image" content="https://hashaamshahid.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hashaam Shahid Yousafzai, Studio Head and Game Producer. D1 retention 9.4% to 40.7% on Sword Knight: Puzzle War.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hashaam Shahid Yousafzai — Game Producer, LiveOps &amp; Game Economy">
+<meta name="twitter:description" content="D1 retention 9.4% → 40.7% in three builds on Sword Knight: Puzzle War.">
+<meta name="twitter:image" content="https://hashaamshahid.com/og.png">
+
+<meta name="theme-color" content="#F5F8F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1311" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/hud.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script>
+  // Apply a saved theme before first paint, so there is no flash.
+  try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Hashaam Shahid Yousafzai",
+  "url": "https://hashaamshahid.com/",
+  "image": "https://hashaamshahid.com/assets/img/headshot-720.webp",
+  "jobTitle": "Studio Head / Game Producer",
+  "worksFor": { "@type": "Organization", "name": "Glitch (Pvt) Ltd" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Islamabad", "addressCountry": "PK" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "COMSATS University Islamabad" },
+  "email": "mailto:hsyz2019@gmail.com",
+  "sameAs": ["https://www.linkedin.com/in/hsyz/"],
+  "knowsAbout": ["Game production", "LiveOps", "Game economy design", "Retention optimisation", "Operations leadership"]
+}
+</script>
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- Background layers: depth gradient, hex grid, animated circuit traces -->
-<div class="bg bg-depth" aria-hidden="true"></div>
-<div class="bg bg-hex" aria-hidden="true"></div>
-<div class="bg bg-circuit" aria-hidden="true">
-  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
-    <defs>
-      <path id="c1" d="M0 120 H220 L260 160 H520"/>
-      <path id="c2" d="M1440 210 H1180 L1140 250 H960 L930 280"/>
-      <path id="c3" d="M0 640 H140 L180 600 H360"/>
-      <path id="c4" d="M1440 720 H1250 L1210 760 H1060"/>
-      <path id="c5" d="M300 900 V820 L340 780 H460"/>
-      <path id="c6" d="M1100 0 V70 L1140 110 H1280"/>
-      <path id="c7" d="M60 380 H110 L150 420 V520"/>
-      <path id="c8" d="M1380 430 H1330 L1290 470 V560"/>
-    </defs>
-    <g>
-      <use href="#c1" class="trace"/><use href="#c2" class="trace"/><use href="#c3" class="trace"/><use href="#c4" class="trace"/>
-      <use href="#c5" class="trace"/><use href="#c6" class="trace"/><use href="#c7" class="trace"/><use href="#c8" class="trace"/>
-    </g>
-    <g>
-      <circle class="trace-node" cx="520" cy="160" r="4"/><circle class="trace-node" cx="930" cy="280" r="4"/>
-      <circle class="trace-node" cx="360" cy="600" r="4"/><circle class="trace-node" cx="1060" cy="760" r="4"/>
-      <circle class="trace-node" cx="460" cy="780" r="4"/><circle class="trace-node" cx="1280" cy="110" r="4"/>
-      <circle class="trace-node" cx="150" cy="520" r="4"/><circle class="trace-node" cx="1290" cy="560" r="4"/>
-    </g>
-    <g>
-      <use href="#c1" class="pulse"/><use href="#c2" class="pulse"/><use href="#c4" class="pulse"/>
-      <use href="#c5" class="pulse"/><use href="#c6" class="pulse"/><use href="#c3" class="pulse"/>
-    </g>
-  </svg>
-</div>
-
-<div class="page">
-
-  <!-- ================================================================
-       HUD BAR — brand, chapter navigation, SFX toggle, XP progress
-       ================================================================ -->
-  <header class="hud" id="hud">
-    <div class="wrap hud-row">
-      <a class="brand" href="#briefing"><i aria-hidden="true"></i>HASHAAM.SHAHID <span>// SYS.2026</span></a>
-      <nav class="hud-nav" id="hudnav" aria-label="Chapters">
-        <a href="#briefing" class="is-unlocked is-current"><span class="lv">LVL 01</span> BRIEFING</a>
-        <a href="#questlog"><span class="lv">LVL 02</span> QUEST LOG</a>
-        <a href="#arsenal"><span class="lv">LVL 03</span> ARSENAL</a>
-        <a href="#skilltree"><span class="lv">LVL 04</span> SKILL TREE</a>
-        <a href="#comms"><span class="lv">LVL 05</span> COMMS</a>
-      </nav>
-      <div class="hud-tools">
-        <span class="ach-count" id="achCount">ACH <b>0</b>/5</span>
-        <button class="hud-btn" id="sfxBtn" type="button" aria-pressed="false">SFX: OFF</button>
-        <button class="hud-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="hudnav">MENU</button>
-      </div>
-    </div>
-    <div class="wrap xp-row" aria-hidden="true">
-      <span class="xp-lvl" id="xpLvl">LVL 01 // BRIEFING</span>
-      <div class="xp-track" id="xpTrack"><div class="xp-fill" id="xpFill"></div></div>
-      <span class="xp-num" id="xpNum">XP <b>0000</b>/1000</span>
-    </div>
-  </header>
-
-  <main id="main">
-
-    <!-- ================================================================
-         LVL 01 — BRIEFING: hero command deck
-         ================================================================ -->
-    <section id="briefing" class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div class="hero-text">
-          <p class="status-pill ch"><span class="dot" aria-hidden="true"></span>STATUS: OPEN FOR UA PARTNERSHIPS &amp; EXECUTIVE ROLES</p>
-          <h1 id="hero-title"><span>HASHAAM</span><span>SHAHID</span></h1>
-          <p class="subhead">Enroute to innovation &mdash; Scaling Games</p>
-          <p class="summary">I scale hybrid-casual game portfolios &mdash; leading the user acquisition and business development partnerships that put the right titles in front of players &mdash; and I build games across PC, mobile and web. Underneath both sits six years of operations: the dashboards, pipelines and systems that let a small studio move like a large one.</p>
-          <div class="ctas">
-            <a class="btn btn-primary ch" href="#comms" data-cta="contact">[ INITIATE MISSION // CONTACT ]</a>
-            <a class="btn btn-ghost ch" href="#questlog">[ EXPLORE QUEST LOG ]</a>
-          </div>
-          <div class="stats">
-            <div class="stat ch"><p class="stat-v" data-count="12" data-suffix="+">12+</p><p class="stat-l">Titles in studio portfolio</p></div>
-            <div class="stat ch"><p class="stat-v" data-count="700" data-suffix="+">700+</p><p class="stat-l">Cohort builders scaled</p></div>
-            <div class="stat ch"><p class="stat-v word" data-decode="MULTI-PLATFORM">MULTI-PLATFORM</p><p class="stat-l">PC, mobile &amp; web</p></div>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <div class="rig">
-            <svg class="ring ring-a" viewBox="0 0 400 400" aria-hidden="true"><circle class="r1" cx="200" cy="200" r="196"/><circle class="r2" cx="200" cy="200" r="182"/></svg>
-            <svg class="ring ring-b" viewBox="0 0 400 400" aria-hidden="true"><circle class="r3" cx="200" cy="200" r="166"/><circle class="r4" cx="200" cy="200" r="154"/></svg>
-
-            <div class="hexframe">
-              <div class="hexclip">
-                <!-- ==========================================================
-                     PORTRAIT: drop your cel-shaded portrait at /assets/portrait.png
-                     Best results: about 800 x 920 px, subject centred, with a
-                     transparent or #0E2946 background so it blends into the frame.
-                     Until the file exists, the HS monogram below shows instead.
-                     ========================================================== -->
-                <img src="/assets/portrait.png" alt="Portrait of Hashaam Shahid" width="800" height="920"
-                     onerror="this.hidden=true;this.nextElementSibling.hidden=false">
-                <div class="portrait-fallback" hidden aria-hidden="true">HS<small>OPERATOR</small></div>
-                <span class="scan" aria-hidden="true"></span>
-              </div>
-              <svg class="hexline" viewBox="0 0 86.6 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="43.3,0.8 85.8,25.4 85.8,74.6 43.3,99.2 0.8,74.6 0.8,25.4"/></svg>
-            </div>
-
-            <span class="badge ch b1"><i aria-hidden="true"></i>UA &amp; BD LEAD</span>
-            <span class="badge ch b2"><i aria-hidden="true"></i>GAME PRODUCER</span>
-            <span class="badge ch b3"><i aria-hidden="true"></i>OPS ARCHITECT</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         LVL 02 — QUEST LOG: featured missions
-         Card text lives here; the briefing detail is in MISSIONS in hud.js
-         ================================================================ -->
-    <section id="questlog" class="sec" aria-labelledby="quest-title">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="sec-lvl">LVL 02 // QUEST LOG</p>
-          <h2 id="quest-title">Featured Missions</h2>
-          <p>Five operations across game scaling, development and ecosystem building. Open any mission for the full tactical briefing.</p>
-        </div>
-
-        <div class="filters" role="group" aria-label="Filter missions">
-          <button class="filter ch" type="button" data-filter="all" aria-pressed="true">ALL MISSIONS</button>
-          <button class="filter ch" type="button" data-filter="ua" aria-pressed="false">GAME SCALING &amp; UA</button>
-          <button class="filter ch" type="button" data-filter="dev" aria-pressed="false">GAME DEV</button>
-          <button class="filter ch" type="button" data-filter="ops" aria-pressed="false">OPERATIONS &amp; VENTURES</button>
-        </div>
-        <p class="sr" id="filterStatus" aria-live="polite"></p>
-
-        <div class="missions">
-          <article class="mission ch" data-mission="msn-01" data-cat="ua">
-            <div class="m-top"><span class="m-id">MSN-01</span><span class="tag t-ua">UA &amp; GROWTH</span></div>
-            <h3>Hybrid-Casual Game Studio Scaling</h3>
-            <p class="m-sum">Co-leading business development and User Acquisition (UA) partnership outreach for a 12-title portfolio of RPG and puzzle games.</p>
-            <ul class="chips"><li>12+ Titles</li><li>Publisher &amp; UA Partner Pipeline</li><li>Global Scaling</li></ul>
-            <button class="m-open" type="button" aria-haspopup="dialog">OPEN BRIEFING<span class="sr">: Hybrid-Casual Game Studio Scaling</span> <span aria-hidden="true">&#9656;</span></button>
-          </article>
-
-          <article class="mission ch" data-mission="msn-02" data-cat="dev">
-            <div class="m-top"><span class="m-id">MSN-02</span><span class="tag t-dev">GAME DEV</span></div>
-            <h3>Hollow Echoes (PC Steam Title)</h3>
-            <p class="m-sum">Concept, atmospheric world-building, and development of a post-war psychological horror experience built for PC/Steam.</p>
-            <ul class="chips"><li>Unity Engine</li><li>Narrative &amp; Environment Design</li><li>Steam Pipeline</li></ul>
-            <button class="m-open" type="button" aria-haspopup="dialog">OPEN BRIEFING<span class="sr">: Hollow Echoes</span> <span aria-hidden="true">&#9656;</span></button>
-          </article>
-
-          <article class="mission ch" data-mission="msn-03" data-cat="dev">
-            <div class="m-top"><span class="m-id">MSN-03</span><span class="tag t-dev">GAME DEV</span></div>
-            <h3>Casual Pegboard &amp; Arcade Prototypes</h3>
-            <p class="m-sum">Rapid development of tactile mobile pegboard puzzle mechanics and web-playable light-gun arcade experiences.</p>
-            <ul class="chips"><li>Custom 2D/3D Sprite Pipelines</li><li>High-Retention Core Loops</li></ul>
-            <button class="m-open" type="button" aria-haspopup="dialog">OPEN BRIEFING<span class="sr">: Casual Pegboard and Arcade Prototypes</span> <span aria-hidden="true">&#9656;</span></button>
-          </article>
-
-          <article class="mission ch" data-mission="msn-04" data-cat="ops">
-            <div class="m-top"><span class="m-id">MSN-04</span><span class="tag t-ops">OPERATIONS</span></div>
-            <h3>Gaming &amp; Animation Ecosystem Operations (CEGA)</h3>
-            <p class="m-sum">Engineered centralized operational dashboards, application reconciliation systems, and incubation/training workflows.</p>
-            <ul class="chips"><li>727+ Validated Builders</li><li>Live Analytics Dashboards</li><li>Zero-Friction Ops</li></ul>
-            <button class="m-open" type="button" aria-haspopup="dialog">OPEN BRIEFING<span class="sr">: CEGA ecosystem operations</span> <span aria-hidden="true">&#9656;</span></button>
-          </article>
-
-          <article class="mission ch" data-mission="msn-05" data-cat="ops">
-            <div class="m-top"><span class="m-id">MSN-05</span><span class="tag t-ven">VENTURES</span></div>
-            <h3>Multi-Venture Digital &amp; E-Commerce Growth</h3>
-            <p class="m-sum">Full-stack storefront deployment, conversion tracking (gtag.js), and paid acquisition campaigns across multiple commercial brands.</p>
-            <ul class="chips"><li>Meta &amp; Google Ads</li><li>End-to-End Funnel Architecture</li></ul>
-            <button class="m-open" type="button" aria-haspopup="dialog">OPEN BRIEFING<span class="sr">: Multi-Venture Digital and E-Commerce Growth</span> <span aria-hidden="true">&#9656;</span></button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         LVL 03 — ARSENAL: tactical loadouts
-         ================================================================ -->
-    <section id="arsenal" class="sec" aria-labelledby="arsenal-title">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="sec-lvl">LVL 03 // ARSENAL</p>
-          <h2 id="arsenal-title">Tactical Loadout</h2>
-          <p>The modules I equip for each kind of mission. Switch loadouts to see what each one carries.</p>
-        </div>
-
-        <div class="tabs" role="tablist" aria-label="Loadouts">
-          <button class="tab" role="tab" type="button" id="tab-game" aria-controls="panel-game" aria-selected="true" tabindex="0"><span class="n">01</span>GAME &amp; CREATIVE STACK</button>
-          <button class="tab" role="tab" type="button" id="tab-ops" aria-controls="panel-ops" aria-selected="false" tabindex="-1"><span class="n">02</span>OPERATIONS &amp; DATA</button>
-          <button class="tab" role="tab" type="button" id="tab-growth" aria-controls="panel-growth" aria-selected="false" tabindex="-1"><span class="n">03</span>GROWTH &amp; WEB</button>
-        </div>
-
-        <div class="arsenal-panel" role="tabpanel" id="panel-game" aria-labelledby="tab-game">
-          <div class="loadout show">
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">UN</span><div><p class="mod-type">ENGINE</p><h3 class="mod-name">Unity</h3><p class="mod-desc">Production and prototyping across PC, mobile and web builds.</p><p class="equipped">EQUIPPED</p></div></div>
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">GD</span><div><p class="mod-type">SYSTEMS</p><h3 class="mod-name">Game Design &amp; Economy</h3><p class="mod-desc">Progression curves, currencies and sinks, tuned against live retention data.</p><p class="equipped">EQUIPPED</p></div></div>
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">UA</span><div><p class="mod-type">GROWTH</p><h3 class="mod-name">UA &amp; Publishing Strategy</h3><p class="mod-desc">Partner pipelines, CPI economics, and deciding which titles earn the spend.</p><p class="equipped">EQUIPPED</p></div></div>
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">AI</span><div><p class="mod-type">PIPELINE</p><h3 class="mod-name">AI Art &amp; Prompt Pipelines</h3><p class="mod-desc">Generated art sets assembled into production-ready UI, icons and store assets.</p><p class="equipped">EQUIPPED</p></div></div>
-          </div>
-        </div>
-
-        <div class="arsenal-panel" role="tabpanel" id="panel-ops" aria-labelledby="tab-ops" hidden>
-          <div class="loadout">
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">SA</span><div><p class="mod-type">CORE</p><h3 class="mod-name">Systems Architecture</h3><p class="mod-desc">Processes designed to keep running without the person who built them.</p><p class="equipped">EQUIPPED</p></div></div>
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">ED</span><div><p class="mod-type">INTEL</p><h3 class="mod-name">Executive Dashboards</h3><p class="mod-desc">Leadership reporting that replaces ad-hoc updates with one live view.</p><p class="equipped">EQUIPPED</p></div></div>
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">KP</span><div><p class="mod-type">INTEL</p><h3 class="mod-name">KPI &amp; Cohort Analytics</h3><p class="mod-desc">D1/D3/D7 retention, LTV and eCPM by market across live game portfolios.</p><p class="equipped">EQUIPPED</p></div></div>
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">PA</span><div><p class="mod-type">CORE</p><h3 class="mod-name">Process Automation</h3><p class="mod-desc">Recurring manual work turned into scheduled pipelines that run on their own.</p><p class="equipped">EQUIPPED</p></div></div>
-          </div>
-        </div>
-
-        <div class="arsenal-panel" role="tabpanel" id="panel-growth" aria-labelledby="tab-growth" hidden>
-          <div class="loadout">
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">GA</span><div><p class="mod-type">PAID</p><h3 class="mod-name">Google Ads</h3><p class="mod-desc">Search and app campaigns, with budget reallocated on revenue-to-spend.</p><p class="equipped">EQUIPPED</p></div></div>
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">MA</span><div><p class="mod-type">PAID</p><h3 class="mod-name">Meta Ads Manager</h3><p class="mod-desc">Paid social acquisition and creative testing.</p><p class="equipped">EQUIPPED</p></div></div>
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">SH</span><div><p class="mod-type">COMMERCE</p><h3 class="mod-name">Shopify</h3><p class="mod-desc">Storefronts built, configured and deployed end to end.</p><p class="equipped">EQUIPPED</p></div></div>
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">CT</span><div><p class="mod-type">INTEL</p><h3 class="mod-name">Conversion Tracking</h3><p class="mod-desc">gtag.js events wired so every campaign is accountable for what it returns.</p><p class="equipped">EQUIPPED</p></div></div>
-            <div class="module ch"><span class="mod-icon" aria-hidden="true">JS</span><div><p class="mod-type">BUILD</p><h3 class="mod-name">HTML / JS Prototyping</h3><p class="mod-desc">Web-playable prototypes and interactive tools, shipped fast.</p><p class="equipped">EQUIPPED</p></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         LVL 04 — SKILL TREE: three classes, twelve skill nodes
-         ================================================================ -->
-    <section id="skilltree" class="sec" aria-labelledby="tree-title">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="sec-lvl">LVL 04 // SKILL TREE</p>
-          <h2 id="tree-title">Class Specialisations</h2>
-          <p>Three classes, twelve skill nodes. Select a class to trace its branch, or any node for detail.</p>
-        </div>
-
-        <div class="tree" id="tree">
-          <div class="core"><div class="core-node ch">HS // CORE<small>3 CLASSES &middot; 12 NODES</small></div></div>
-
-          <div class="branches">
-            <div class="branch" data-class="a" data-desc="Growing a game portfolio from the business side: choosing which titles earn scale, securing the partners and spend behind them, and tuning monetisation so growth pays for itself.">
-              <button class="class-node ch" type="button" aria-pressed="false"><span class="cn-k">CLASS A</span><span class="cn-n">Game Scaling &amp; UA</span><span class="cn-c">4 SKILL NODES</span></button>
-              <ul class="skills">
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Deciding which titles in a portfolio deserve scale, and when to stop spending on the rest."><i aria-hidden="true"></i>Hybrid-Casual Portfolio Growth</button></li>
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Publisher and network relationships that put spend behind the right games."><i aria-hidden="true"></i>UA Partnerships</button></li>
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Rewarded, interstitial and banner frequency per DAU, plus IAP, tuned against retention rather than at its expense."><i aria-hidden="true"></i>Monetization</button></li>
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Pitch material that leads with data a partner can act on."><i aria-hidden="true"></i>Studio Pitching</button></li>
-              </ul>
-            </div>
-
-            <div class="branch" data-class="b" data-desc="Building the games themselves: one Unity-based production line shipping to PC, mobile and web, with prototypes proving the fun before content gets funded.">
-              <button class="class-node ch" type="button" aria-pressed="false"><span class="cn-k">CLASS B</span><span class="cn-n">Game Production &amp; Tech</span><span class="cn-c">4 SKILL NODES</span></button>
-              <ul class="skills">
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Engine of choice across PC, mobile and web builds."><i aria-hidden="true"></i>Unity</button></li>
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="One studio shipping to three platforms without needing three separate teams."><i aria-hidden="true"></i>Web / Mobile / PC Pipelines</button></li>
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="From a mechanic idea to a playable test in days rather than months."><i aria-hidden="true"></i>Rapid Prototyping</button></li>
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Directing AI tools for code and art, and checking everything they produce before it ships."><i aria-hidden="true"></i>AI-Assisted Workflows</button></li>
-              </ul>
-            </div>
-
-            <div class="branch" data-class="c" data-desc="The engine room: the systems, dashboards and paid acquisition that let a small team operate like a large one.">
-              <button class="class-node ch" type="button" aria-pressed="false"><span class="cn-k">CLASS C</span><span class="cn-n">Operations &amp; Growth</span><span class="cn-c">4 SKILL NODES</span></button>
-              <ul class="skills">
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Operations built to survive audits, handovers and growth."><i aria-hidden="true"></i>Systems Architecture</button></li>
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Live KPI views for leadership, partners and funders, in place of ad-hoc status updates."><i aria-hidden="true"></i>Analytics Dashboards</button></li>
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Paid acquisition measured on what it returns, not just what it reaches."><i aria-hidden="true"></i>Performance Marketing</button></li>
-                <li><button class="skill-btn ch" type="button" aria-pressed="false" data-desc="Storefronts, funnels and conversion tracking across multiple brands."><i aria-hidden="true"></i>E-Commerce</button></li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="tree-detail ch" aria-live="polite">
-            <p class="td-k" id="tdK">CLASS A // CLASS ACTIVE</p>
-            <p class="td-n" id="tdN">Game Scaling &amp; UA</p>
-            <p class="td-d" id="tdD">Growing a game portfolio from the business side: choosing which titles earn scale, securing the partners and spend behind them, and tuning monetisation so growth pays for itself.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         LVL 05 — COMMS: contact terminal
-         ================================================================ -->
-    <section id="comms" class="sec" aria-labelledby="comms-title">
-      <span id="contact" class="anchor-alias" aria-hidden="true"></span>
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="sec-lvl">LVL 05 // COMMS</p>
-          <h2 id="comms-title">Comms Terminal</h2>
-          <p>Open a channel for UA and publishing partnerships, game development collaborations, or executive and operations roles.</p>
-        </div>
-
-        <div class="comms-grid">
-          <div class="terminal ch">
-            <div class="term-bar"><span>UPLINK // COMMS-01</span><span class="open">CHANNEL OPEN</span></div>
-            <div class="term-body">
-              <div class="boot" id="boot" aria-hidden="true">
-                <div>&gt; establishing uplink ........ <span class="ok">OK</span></div>
-                <div>&gt; routing to me@hashaamshahid.com ... <span class="ok">OK</span></div>
-                <div>&gt; channel open. awaiting transmission</div>
-              </div>
-
-              <form id="commsForm" novalidate>
-                <div class="form-grid">
-                  <div class="field">
-                    <label for="f-name">NAME <b aria-hidden="true">*</b></label>
-                    <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
-                  </div>
-                  <div class="field">
-                    <label for="f-org">ORGANIZATION / STUDIO</label>
-                    <input id="f-org" name="org" type="text" autocomplete="organization" placeholder="Studio or company">
-                  </div>
-                  <div class="field full">
-                    <label for="f-type">MISSION TYPE <b aria-hidden="true">*</b></label>
-                    <select id="f-type" name="type" required>
-                      <option value="">Select a mission type</option>
-                      <option>UA / Publishing Partnership</option>
-                      <option>Game Dev Collaboration</option>
-                      <option>Executive / Ops Role</option>
-                      <option>General Inquiry</option>
-                    </select>
-                  </div>
-                  <div class="field full">
-                    <label for="f-msg">MESSAGE <b aria-hidden="true">*</b></label>
-                    <textarea id="f-msg" name="message" rows="5" placeholder="What's the mission?" required></textarea>
-                  </div>
-                </div>
-                <div class="form-foot">
-                  <button class="btn btn-primary ch" type="submit">[ TRANSMIT ]</button>
-                  <p class="form-note">Opens your email app with this message ready to send.</p>
-                </div>
-                <p class="term-status" id="termStatus" aria-live="polite"></p>
-              </form>
-            </div>
-          </div>
-
-          <aside class="intel ch" aria-label="Direct contact">
-            <h3>DIRECT LINE</h3>
-            <!-- CUSTOMIZE: the address itself is set in SITE.email at the top of /assets/hud.js -->
-            <a class="email" data-email="text" href="mailto:me@hashaamshahid.com">me@hashaamshahid.com</a>
-            <div class="copy-row"><button class="btn btn-ghost btn-sm ch" id="copyEmail" type="button">[ COPY EMAIL ]</button></div>
-            <p class="term-status" id="copyStatus" aria-live="polite"></p>
-            <div class="rule"></div>
-            <h3>FIELD LINKS</h3>
-            <!-- CUSTOMIZE: link URLs are set in SITE at the top of /assets/hud.js; empty ones stay hidden -->
-            <div class="links">
-              <a class="link-badge ch" data-link="linkedin" href="https://www.linkedin.com/in/hsyz/" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm3 7v7h2.4v-7zm1.2-3.6a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zM11.5 10v7h2.4v-3.7c0-1 .5-1.7 1.4-1.7s1.2.6 1.2 1.6V17h2.4v-4.3c0-2-.9-3.1-2.7-3.1-1.1 0-1.9.5-2.3 1.2V10z" fill-rule="evenodd"/></svg>
-                LINKEDIN<span aria-hidden="true">&#8599;</span>
-              </a>
-              <a class="link-badge ch" data-link="steam" href="#" target="_blank" rel="noopener" hidden>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 7.5h9.6a5.2 5.2 0 0 1 4.8 7.2l-.7 1.7a2.4 2.4 0 0 1-4.1.5l-1.5-2H8.7l-1.5 2a2.4 2.4 0 0 1-4.1-.5l-.7-1.7a5.2 5.2 0 0 1 4.8-7.2zM6.4 10.6v1.3H5.1v1.7h1.3v1.3h1.7v-1.3h1.3v-1.7H8.1v-1.3zm9.9.1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm2.1 1.9a1 1 0 1 0 0 2 1 1 0 0 0 0-2z" fill-rule="evenodd"/></svg>
-                STEAM / PORTFOLIO<span aria-hidden="true">&#8599;</span>
-              </a>
-              <a class="link-badge ch" data-link="x" href="#" target="_blank" rel="noopener" hidden>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.3l4 5.5L16.9 4H20l-6.2 7.3L20.4 20h-4.3l-4.3-5.9L6.8 20H3.7l6.6-7.6z"/></svg>
-                X / SOCIALS<span aria-hidden="true">&#8599;</span>
-              </a>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="wrap foot">
-    <span>&copy; 2026 HASHAAM SHAHID YOUSAFZAI // SYS.2026</span>
-    <span><a href="https://www.linkedin.com/in/hsyz/" target="_blank" rel="noopener">LINKEDIN</a> &middot; <a data-email href="mailto:me@hashaamshahid.com">EMAIL</a></span>
-  </footer>
-</div>
-
-<!-- Tactical mission briefing modal (filled from MISSIONS in hud.js) -->
-<dialog id="brief" class="brief" aria-labelledby="briefTitle">
-  <div class="brief-panel ch">
-    <div class="brief-head">
-      <p class="brief-kicker" id="briefKicker">TACTICAL MISSION BRIEFING</p>
-      <button class="btn btn-ghost btn-sm ch" id="briefClose" type="button">CLOSE &#10005;</button>
-    </div>
-    <div class="brief-scroll">
-      <div class="brief-title-row"><h3 id="briefTitle">Mission</h3><span class="tag" id="briefTag"></span></div>
-      <div class="brief-sec"><h4>OBJECTIVE</h4><p id="briefObjective"></p></div>
-      <div class="brief-sec"><h4>STRATEGY / EXECUTION</h4><ul class="brief-list" id="briefStrategy"></ul></div>
-      <div class="brief-sec"><h4>IMPACT METRICS</h4><div class="metric-grid" id="briefMetrics"></div></div>
-      <div class="brief-sec"><h4>TECH / TOOL STACK</h4><ul class="chips" id="briefStack"></ul></div>
-    </div>
-    <div class="brief-foot">
-      <button class="btn btn-ghost btn-sm ch" id="briefPrev" type="button">&#9666; PREV</button>
-      <span class="brief-pos" id="briefPos"></span>
-      <button class="btn btn-ghost btn-sm ch" id="briefNext" type="button">NEXT &#9656;</button>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="mark" href="/" aria-label="Hashaam Shahid Yousafzai, home">
+      <span class="mark-badge" aria-hidden="true">HS</span>
+      <span class="mark-name">Hashaam Shahid Yousafzai</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#case-study">Case study</a>
+      <a href="#games">Games</a>
+      <a href="#economy">Economy &amp; LiveOps</a>
+      <a href="#operations">Operations</a>
+      <a href="#builds">AI &amp; web</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="top-tools">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     </div>
   </div>
-</dialog>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+</header>
 
-<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<main id="main">
 
-<script src="/assets/hud.js"></script>
+  <!-- ============================== HERO ============================== -->
+  <section class="hero wrap" aria-labelledby="name">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Studio Head · Game Producer · LiveOps &amp; Game Economy</p>
+        <h1 id="name">Hashaam Shahid Yousafzai</h1>
+        <p class="tagline">I run game production on data, not guesswork. Every build has to beat the last one.</p>
+        <p class="intro">6+ years in mobile free-to-play games: production, LiveOps, retention and level-funnel optimisation, and game economy design — plus operations leadership and AI automation.</p>
+        <p class="where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Islamabad, Pakistan · open to roles worldwide</p>
+        <div class="ctas">
+          <!-- CV: drop your CV into the site root as cv.pdf -->
+          <a class="btn btn-primary" href="/cv.pdf" download="Hashaam-Shahid-Yousafzai-CV.pdf">Download CV <span class="btn-meta">PDF</span></a>
+          <a class="btn btn-ghost" href="#contact">Contact</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="/assets/img/headshot-720.webp"
+             srcset="/assets/img/headshot-360.webp 360w, /assets/img/headshot-720.webp 720w"
+             sizes="(max-width: 760px) 112px, 320px"
+             width="720" height="720" fetchpriority="high"
+             alt="Illustrated portrait of Hashaam Shahid Yousafzai in a grey suit and tie">
+      </figure>
+    </div>
+
+    <ul class="stats" aria-label="Headline numbers">
+      <li class="stat stat-lead">
+        <div class="stat-top"><p class="stat-k">D1 retention</p><p class="x-chip">4.3x</p></div>
+        <p class="stat-v">9.4% <span aria-hidden="true">→</span><span class="sr"> to </span> 40.7%</p>
+        <div class="mini" aria-hidden="true">
+          <div class="mini-row"><span>Build 1</span><div class="bar"><i style="--w:9.4%"></i></div></div>
+          <div class="mini-row"><span>Build 3</span><div class="bar is-after"><i style="--w:40.7%"></i></div></div>
+        </div>
+        <p class="stat-l">Sword Knight: Puzzle War, build 1 to build 3</p>
+      </li>
+      <li class="stat">
+        <div class="stat-top"><p class="stat-k">Live titles tracked</p></div>
+        <p class="stat-v">8+</p>
+        <p class="stat-l">Across the US, Brazil and India, as Game Designer (LiveOps) at Game District</p>
+      </li>
+      <li class="stat">
+        <div class="stat-top"><p class="stat-k">Program applications</p></div>
+        <p class="stat-v">4,000+</p>
+        <p class="stat-l">For CEGA Pakistan, a national gaming program I launched</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============================== CASE STUDY ============================== -->
+  <section id="case-study" class="section" aria-labelledby="cs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Featured case study</p>
+        <h2 id="cs-title">Sword Knight: Puzzle War — D1 retention from 9.4% to 40.7% in three builds</h2>
+      </div>
+
+      <article class="cs-card">
+        <header class="cs-meta">
+          <img class="app-icon" src="/assets/img/sk-icon.webp" width="160" height="160" alt="" loading="lazy">
+          <div class="cs-who">
+            <p class="cs-game">Sword Knight: Puzzle War</p>
+            <p class="cs-sub">Glitch (GlitchTech) · My role: Studio Head · Live on Google Play</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.GlitchTech.SwordsManPuzzle&amp;hl=en" target="_blank" rel="noopener">Google Play <span aria-hidden="true">↗</span></a>
+        </header>
+
+        <div class="cs-body">
+          <dl class="story">
+            <div><dt>Problem</dt><dd>Build 1 was losing players fast: only 29.6% reached Level 2, and 9.4% came back the next day.</dd></div>
+            <div><dt>What I owned</dt><dd>The product from prototype to Google Play launch: roadmap, build priorities, the cross-functional team (dev, art, QA) and KPI tracking.</dd></div>
+            <div><dt>What we changed</dt><dd>Three build iterations, each prioritised from level-funnel and playtime data.</dd></div>
+            <div><dt>Result</dt><dd>D1 retention up 4.3x, Level 5 conversion up 3.9x, D1 playtime up 3.5x.</dd></div>
+          </dl>
+
+          <figure class="chart">
+            <svg viewBox="0 0 560 290" role="img" aria-labelledby="chartTitle chartDesc">
+              <title id="chartTitle">Sword Knight: Puzzle War KPIs across builds 1 to 3</title>
+              <desc id="chartDesc">Line chart. D1 retention rises from 9.4% in build 1 to 40.7% in build 3. Level 2 conversion rises from 29.6% to 83.0%. Level 5 conversion rises from 8.2% to 32.1%.</desc>
+              <g class="ch-grid">
+                <line x1="60" x2="380" y1="20" y2="20"/><line x1="60" x2="380" y1="77.5" y2="77.5"/>
+                <line x1="60" x2="380" y1="135" y2="135"/><line x1="60" x2="380" y1="192.5" y2="192.5"/>
+              </g>
+              <line class="ch-base" x1="60" x2="380" y1="250" y2="250"/>
+              <g class="ch-axis" text-anchor="end">
+                <text x="50" y="24">100%</text><text x="50" y="81.5">75%</text><text x="50" y="139">50%</text>
+                <text x="50" y="196.5">25%</text><text x="50" y="254">0%</text>
+              </g>
+              <g class="ch-axis ch-x" text-anchor="middle">
+                <text x="70" y="274">Build 1</text><text x="225" y="274">Build 2</text><text x="380" y="274">Build 3</text>
+              </g>
+              <polyline class="ch-line ch-l2" points="70,181.92 225,96.59 380,59.1"/>
+              <polyline class="ch-line ch-l5" points="70,231.14 225,198.94 380,176.17"/>
+              <polyline class="ch-line ch-d1" points="70,228.38 225,189.05 380,156.39"/>
+              <g class="ch-dots ch-dots-n">
+                <circle cx="70" cy="181.92" r="4.5"/><circle cx="225" cy="96.59" r="4.5"/><circle cx="380" cy="59.1" r="4.5"/>
+                <circle cx="70" cy="231.14" r="4.5"/><circle cx="225" cy="198.94" r="4.5"/><circle cx="380" cy="176.17" r="4.5"/>
+              </g>
+              <g class="ch-dots ch-dots-a">
+                <circle cx="70" cy="228.38" r="5.5"/><circle cx="225" cy="189.05" r="5.5"/><circle cx="380" cy="156.39" r="5.5"/>
+              </g>
+              <g class="ch-lab">
+                <text class="ch-name" x="394" y="56">Level 2 conversion</text><text class="ch-val" x="394" y="73">29.6% → 83.0%</text>
+                <text class="ch-name ch-name-a" x="394" y="146">D1 retention</text><text class="ch-val" x="394" y="163">9.4% → 40.7%</text>
+                <text class="ch-name" x="394" y="192">Level 5 conversion</text><text class="ch-val" x="394" y="209">8.2% → 32.1%</text>
+              </g>
+            </svg>
+            <figcaption>In-game analytics, builds 1–3. Dashed line: Level 5 conversion.</figcaption>
+          </figure>
+        </div>
+
+        <ul class="kpis" aria-label="Build 1 compared with build 3">
+          <li class="kpi">
+            <div class="kpi-head"><span class="kpi-name">D1 retention</span><span class="kpi-vals">9.4% <span aria-hidden="true">→</span><span class="sr"> to </span> 40.7%</span><span class="x-chip">4.3x</span></div>
+            <div class="kpi-bars" aria-hidden="true"><div class="mini-row"><span>B1</span><div class="bar"><i style="--w:9.4%"></i></div></div><div class="mini-row"><span>B3</span><div class="bar is-after"><i style="--w:40.7%"></i></div></div></div>
+          </li>
+          <li class="kpi">
+            <div class="kpi-head"><span class="kpi-name">Level 2 conversion</span><span class="kpi-vals">29.6% <span aria-hidden="true">→</span><span class="sr"> to </span> 83.0%</span><span class="x-chip">2.8x</span></div>
+            <div class="kpi-bars" aria-hidden="true"><div class="mini-row"><span>B1</span><div class="bar"><i style="--w:29.6%"></i></div></div><div class="mini-row"><span>B3</span><div class="bar is-after"><i style="--w:83%"></i></div></div></div>
+          </li>
+          <li class="kpi">
+            <div class="kpi-head"><span class="kpi-name">Level 5 conversion</span><span class="kpi-vals">8.2% <span aria-hidden="true">→</span><span class="sr"> to </span> 32.1%</span><span class="x-chip">3.9x</span></div>
+            <div class="kpi-bars" aria-hidden="true"><div class="mini-row"><span>B1</span><div class="bar"><i style="--w:8.2%"></i></div></div><div class="mini-row"><span>B3</span><div class="bar is-after"><i style="--w:32.1%"></i></div></div></div>
+          </li>
+          <li class="kpi">
+            <div class="kpi-head"><span class="kpi-name">D1 playtime</span><span class="kpi-vals">8m 54s <span aria-hidden="true">→</span><span class="sr"> to </span> 30m 48s</span><span class="x-chip">3.5x</span></div>
+            <div class="kpi-bars" aria-hidden="true"><div class="mini-row"><span>B1</span><div class="bar"><i style="--w:25.4%"></i></div></div><div class="mini-row"><span>B3</span><div class="bar is-after"><i style="--w:88%"></i></div></div></div>
+          </li>
+        </ul>
+        <p class="kpi-note">B1 = build 1, B3 = build 3. Percentages on a 0–100% scale; playtime on a 0–35 minute scale.</p>
+
+        <a class="btn btn-primary" href="/sword-knight">Read the full case study <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================== MORE GAMES ============================== -->
+  <section id="games" class="section" aria-labelledby="games-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">More games</p>
+        <h2 id="games-title">Retention and playtime on other titles</h2>
+        <p class="sec-sub">Peak cohort results, shown as “up to” so they aren't read as averages.</p>
+      </div>
+
+      <div class="games">
+        <article class="game">
+          <header class="game-head">
+            <img class="app-icon" src="/assets/img/ie-icon.webp" width="160" height="160" alt="" loading="lazy">
+            <div><h3>Idle Empire: Tycoon Clicker</h3><p class="game-genre">Idle tycoon · Google Play</p></div>
+          </header>
+          <ul class="tiles">
+            <li><span class="tile-k">D1 retention</span><span class="tile-v"><small>up to</small> 43.24%</span></li>
+            <li><span class="tile-k">D0 playtime</span><span class="tile-v"><small>up to</small> 48 min</span></li>
+            <li><span class="tile-k">D1 playtime</span><span class="tile-v"><small>up to</small> 1h 26m</span></li>
+            <li><span class="tile-k">Sessions per user, D0</span><span class="tile-v"><small>up to</small> 7.97</span></li>
+          </ul>
+          <div class="funnel">
+            <p class="funnel-k">Level conversion <span>· earlier test build</span></p>
+            <div class="f-row"><span class="f-l">Level 2</span><div class="bar is-after"><i style="--w:99.1%"></i></div><span class="f-v">99.1%</span></div>
+            <div class="f-row"><span class="f-l">Level 5</span><div class="bar is-after"><i style="--w:83.5%"></i></div><span class="f-v">83.5%</span></div>
+          </div>
+          <div class="shots">
+            <img src="/assets/img/ie-shot1.webp" width="300" height="534" loading="lazy" alt="Idle Empire screenshot: upgrades list with tap-to-earn coin">
+            <img src="/assets/img/ie-shot2.webp" width="300" height="534" loading="lazy" alt="Idle Empire screenshot: owned and locked upgrades">
+            <img src="/assets/img/ie-shot3.webp" width="300" height="534" loading="lazy" alt="Idle Empire screenshot: prestige screen, rebirth your empire">
+          </div>
+          <a class="text-link" href="https://play.google.com/store/apps/details?id=com.idleempire.tycoon" target="_blank" rel="noopener">View on Google Play <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="game">
+          <header class="game-head">
+            <img class="app-icon" src="/assets/img/cc-icon.webp" width="160" height="160" alt="" loading="lazy">
+            <div><h3>Coin Pusher: Idle Factory</h3><p class="game-genre">Idle coin pusher · Google Play</p></div>
+          </header>
+          <ul class="tiles">
+            <li><span class="tile-k">D1 retention</span><span class="tile-v"><small>up to</small> 41.79%</span></li>
+            <li><span class="tile-k">D0 playtime</span><span class="tile-v"><small>up to</small> 29m 7s</span></li>
+            <li><span class="tile-k">D1 playtime</span><span class="tile-v"><small>up to</small> 1h 6m</span></li>
+            <li><span class="tile-k">Sessions per user, D0</span><span class="tile-v"><small>up to</small> 4.51</span></li>
+          </ul>
+          <div class="funnel">
+            <p class="funnel-k">Level conversion <span>· earlier test build</span></p>
+            <div class="f-row"><span class="f-l">Level 2</span><div class="bar is-after"><i style="--w:89.4%"></i></div><span class="f-v">89.4%</span></div>
+          </div>
+          <div class="shots">
+            <img src="/assets/img/cc-shot1.webp" width="300" height="534" loading="lazy" alt="Coin Pusher screenshot: upgrade everything">
+            <img src="/assets/img/cc-shot2.webp" width="300" height="534" loading="lazy" alt="Coin Pusher screenshot: earn even while away">
+            <img src="/assets/img/cc-shot3.webp" width="300" height="534" loading="lazy" alt="Coin Pusher screenshot: 20 machines to master">
+          </div>
+          <a class="text-link" href="https://play.google.com/store/apps/details?id=com.game.coincollector" target="_blank" rel="noopener">View on Google Play <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+
+      <div class="earlier">
+        <h3>Earlier released titles</h3>
+        <p>Designed and tested at Spartans Global:</p>
+        <ul>
+          <li>Doctor Surgeon Hospital Games</li>
+          <li>Surgeon Simulator Doctor Games</li>
+          <li>Offline Gun Shooting Games 3D</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== ECONOMY & LIVEOPS ============================== -->
+  <section id="economy" class="section" aria-labelledby="econ-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Game economy &amp; LiveOps</p>
+        <h2 id="econ-title">Economy models and live-portfolio analytics</h2>
+      </div>
+
+      <div class="cards-3">
+        <article class="card">
+          <p class="card-meta">Sep 2026 · “We Are Warriors”-style lane-battle idle</p>
+          <h3>Three-currency progression economy</h3>
+          <p>I built a live model of the economy: 24 units across 6 ages, in-battle gold, and an age-unlock ladder tuned to an 11.5-hour campaign.</p>
+          <ul class="chips"><li>3 currencies</li><li>24 units</li><li>6 ages</li><li>11.5 h campaign</li></ul>
+          <p class="card-find"><strong>The finding:</strong> the power-to-cost ratio is the single variable that decides whether the unit roster stays viable.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-meta">Game District · Game Designer, LiveOps</p>
+          <h3>KPIs across 8+ live titles</h3>
+          <div class="funnel">
+            <p class="funnel-k">Retention <span>· up to</span></p>
+            <div class="f-row"><span class="f-l">D1</span><div class="bar is-after"><i style="--w:36%"></i></div><span class="f-v">36%</span></div>
+            <div class="f-row"><span class="f-l">D3</span><div class="bar is-after"><i style="--w:16%"></i></div><span class="f-v">16%</span></div>
+            <div class="f-row"><span class="f-l">D7</span><div class="bar is-after"><i style="--w:11%"></i></div><span class="f-v">11%</span></div>
+          </div>
+          <ul class="tiles tiles-2">
+            <li><span class="tile-k">Day 6/7 LTV</span><span class="tile-v">$0.18–$1.01</span></li>
+            <li><span class="tile-k">eCPM (US)</span><span class="tile-v"><small>up to</small> $32+</span></li>
+          </ul>
+          <p>Titles included Spinner Battle, Traffic Escape, Ragdoll, Number Merge and Twisted Tangle. I built weekly cross-title dashboards for the US, Brazil, India and worldwide.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-meta">Glitch · UA monitoring</p>
+          <h3>Installs against spend</h3>
+          <div class="pair">
+            <div><span class="tile-k">Installs</span><span class="pair-v">100K+</span></div>
+            <div><span class="tile-k">Campaign spend</span><span class="pair-v">$1,893</span></div>
+          </div>
+          <p>Both tracked in a single month, to see which campaigns earned their budget.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== OPERATIONS ============================== -->
+  <section id="operations" class="section" aria-labelledby="ops-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Operations leadership</p>
+        <h2 id="ops-title">CEGA Pakistan: a national program, from zero to live</h2>
+      </div>
+      <article class="card card-wide">
+        <p class="card-meta">AGON Esports · Head of Operations (consulting) · Aug 2025 – Sep 2026</p>
+        <p class="lead-p">I stood up a federally funded gaming and animation training and incubation program across two cities, from zero to live.</p>
+        <ul class="tiles tiles-4">
+          <li><span class="tile-k">Training applications, Cohort 1</span><span class="tile-v">4,000+</span></li>
+          <li><span class="tile-k">Incubation applications, Cohort 1</span><span class="tile-v">400+</span></li>
+          <li><span class="tile-k">Delivery partners</span><span class="tile-v">5</span></li>
+          <li><span class="tile-k">Delivery slippage</span><span class="tile-v">Zero</span></li>
+        </ul>
+        <p>Partners: LUMS, SectionSoft, TechSol, HUM Network and AGON, across two cities, with KPI dashboards for leadership reporting.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================== AI & WEB BUILDS ============================== -->
+  <section id="builds" class="section" aria-labelledby="builds-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">AI &amp; web builds</p>
+        <h2 id="builds-title">Things I've built that run on their own</h2>
+        <p class="sec-sub">Including AI automations for reporting that save teams 5+ hours a week.</p>
+      </div>
+      <div class="builds">
+        <article class="build">
+          <img class="build-shot" src="/assets/img/site-miqyas.webp" width="960" height="600" loading="lazy" alt="Miqyas home page: today's headlines with impact readings">
+          <div class="build-body">
+            <h3><a href="https://www.miqyas.pk/" target="_blank" rel="noopener">Miqyas <span class="url">miqyas.pk ↗</span></a></h3>
+            <p>An AI news service that researches, writes and publishes itself every day, replacing about two hours of manual work a day. Each headline gets a plain-language summary and an impact reading.</p>
+          </div>
+        </article>
+        <article class="build">
+          <img class="build-shot" src="/assets/img/site-invoicedoctor.webp" width="960" height="600" loading="lazy" alt="InvoiceDoctor home page: every invoice, linked back to its PO">
+          <div class="build-body">
+            <h3><a href="https://invoicedoctor.pk/" target="_blank" rel="noopener">InvoiceDoctor <span class="url">invoicedoctor.pk ↗</span></a></h3>
+            <p>FBR-structured invoices with live preview, PDF and IRIS-compatible XML export, for Pakistani businesses.</p>
+          </div>
+        </article>
+        <article class="build">
+          <img class="build-shot" src="/assets/img/site-quotedoctor.webp" width="960" height="600" loading="lazy" alt="QuoteDoctor home page: send quotes that win business">
+          <div class="build-body">
+            <h3><a href="https://quotedoctor.pk/" target="_blank" rel="noopener">QuoteDoctor <span class="url">quotedoctor.pk ↗</span></a></h3>
+            <p>Professional quotations in two minutes, with tax calculated automatically and WhatsApp-ready sharing, for Pakistani contractors and event companies.</p>
+          </div>
+        </article>
+        <article class="build">
+          <img class="build-shot" src="/assets/img/site-intelligentside.webp" width="960" height="600" loading="lazy" alt="Intelligentside home page: marketing for aesthetics clinics">
+          <div class="build-body">
+            <h3><a href="https://intelligentside.com/" target="_blank" rel="noopener">Intelligentside <span class="url">intelligentside.com ↗</span></a></h3>
+            <p>A site for a clinic marketing service: WhatsApp and call answering, booking, reminders and reviews, plus social, ads and web.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== EXPERIENCE ============================== -->
+  <section id="experience" class="section" aria-labelledby="exp-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Experience</p>
+        <h2 id="exp-title">Six years from QA to studio head</h2>
+      </div>
+      <div class="exp-grid">
+        <ol class="timeline">
+          <li><span class="tl-when">Jun 2024 – present</span><div><h3>Studio Head / Project Manager</h3><p>Glitch (Pvt) Ltd, Islamabad</p></div></li>
+          <li><span class="tl-when">Aug 2025 – Sep 2026</span><div><h3>Head of Operations, CEGA Pakistan <span class="tl-tag">consulting</span></h3><p>AGON Esports</p></div></li>
+          <li><span class="tl-when">Nov 2023 – Jun 2024</span><div><h3>Game Designer</h3><p>Game District, Lahore</p></div></li>
+          <li><span class="tl-when">May 2023 – Oct 2023</span><div><h3>Game Planner</h3><p>Envision Software</p></div></li>
+          <li><span class="tl-when">Aug 2022 – Mar 2023</span><div><h3>Game Designer</h3><p>Beastical</p></div></li>
+          <li><span class="tl-when">Sep 2021 – Aug 2022</span><div><h3>Project Coordinator &amp; Game Designer</h3><p>Spartans Global</p></div></li>
+          <li><span class="tl-when">Sep 2020 – Jul 2021</span><div><h3>QA Officer</h3><p>Spartans Global</p></div></li>
+        </ol>
+        <div class="side">
+          <div class="side-block">
+            <h3>Education</h3>
+            <p>BSc Electrical (Power) Engineering<br><span class="muted">COMSATS University Islamabad, 2016–2020</span></p>
+          </div>
+          <div class="side-block">
+            <h3>Awards</h3>
+            <ul class="plain">
+              <li>The Royal Game Designer <span class="muted">· Oct 2021</span></li>
+              <li>Best Performer, “QA Officer” of the Quarter <span class="muted">· Apr 2021</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SKILLS ============================== -->
+  <section id="skills" class="section" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Skills</p>
+        <h2 id="skills-title">What I bring to a team</h2>
+      </div>
+      <dl class="skills">
+        <div><dt>Economy &amp; systems design</dt><dd><ul class="chips"><li>Progression economies</li><li>Currencies &amp; unlock ladders</li><li>Balance modelling</li></ul></dd></div>
+        <div><dt>LiveOps &amp; monetization</dt><dd><ul class="chips"><li>Retention</li><li>LTV</li><li>eCPM</li><li>A/B tests</li><li>IAP design</li><li>Rewarded-video design</li></ul></dd></div>
+        <div><dt>Data &amp; reporting</dt><dd><ul class="chips"><li>KPI dashboards</li><li>Power BI</li><li>UA tracking</li></ul></dd></div>
+        <div><dt>Production</dt><dd><ul class="chips"><li>Full mobile lifecycle</li><li>Cross-functional leadership</li><li>Release management</li></ul></dd></div>
+        <div><dt>Tools</dt><dd><ul class="chips"><li>Jira</li><li>Trello</li><li>ClickUp</li><li>Notion</li><li>Figma</li><li>Miro</li><li>Unity</li></ul></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============================== CONTACT ============================== -->
+  <section id="contact" class="section contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-card">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Hiring for a producer, LiveOps or economy role?</h2>
+        <p class="contact-p">Email is the fastest way to reach me. I'm based in Islamabad and open to roles worldwide.</p>
+        <div class="email-row">
+          <a class="email" href="mailto:hsyz2019@gmail.com">hsyz2019@gmail.com</a>
+          <button class="btn btn-ghost btn-sm copy-btn" id="copyBtn" type="button" data-copy="hsyz2019@gmail.com">Copy</button>
+        </div>
+        <p class="copy-status" id="copyStatus" role="status"></p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="/cv.pdf" download="Hashaam-Shahid-Yousafzai-CV.pdf">Download CV <span class="btn-meta">PDF</span></a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/hsyz/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <span>© 2026 Hashaam Shahid Yousafzai</span>
+    <span><a href="mailto:hsyz2019@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/hsyz/" target="_blank" rel="noopener">LinkedIn</a> · <a href="/sword-knight">Case study</a></span>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 </body>

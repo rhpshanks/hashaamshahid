@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sword Knight: Puzzle War case study — D1 retention 9.4% → 40.7% | Hashaam Shahid Yousafzai</title>
+<meta name="description" content="How three data-driven builds took Sword Knight: Puzzle War from 9.4% to 40.7% D1 retention, Level 5 conversion from 8.2% to 32.1%, and D1 playtime from 8m 54s to 30m 48s.">
+<link rel="canonical" href="https://hashaamshahid.com/sword-knight">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hashaam Shahid Yousafzai">
+<meta property="og:title" content="Sword Knight: Puzzle War — D1 retention 9.4% → 40.7% in three builds">
+<meta property="og:description" content="A case study in level-funnel and playtime-driven iteration, from prototype to Google Play launch.">
+<meta property="og:url" content="https://hashaamshahid.com/sword-knight">
+<meta property="og:image" content="https://hashaamshahid.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hashaam Shahid Yousafzai, Studio Head and Game Producer. D1 retention 9.4% to 40.7% on Sword Knight: Puzzle War.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sword Knight: Puzzle War — D1 retention 9.4% → 40.7%">
+<meta name="twitter:description" content="Three data-driven builds, from prototype to Google Play launch.">
+<meta name="twitter:image" content="https://hashaamshahid.com/og.png">
+
+<meta name="theme-color" content="#F5F8F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1311" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script>
+  try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Sword Knight: Puzzle War — D1 retention 9.4% to 40.7% in three builds",
+  "author": { "@type": "Person", "name": "Hashaam Shahid Yousafzai", "url": "https://hashaamshahid.com/" },
+  "image": "https://hashaamshahid.com/og.png",
+  "mainEntityOfPage": "https://hashaamshahid.com/sword-knight"
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="mark" href="/" aria-label="Hashaam Shahid Yousafzai, home">
+      <span class="mark-badge" aria-hidden="true">HS</span>
+      <span class="mark-name">Hashaam Shahid Yousafzai</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Portfolio sections">
+      <a href="/#case-study">Case study</a>
+      <a href="/#games">Games</a>
+      <a href="/#economy">Economy &amp; LiveOps</a>
+      <a href="/#operations">Operations</a>
+      <a href="/#builds">AI &amp; web</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <div class="top-tools">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+</header>
+
+<main id="main">
+  <div class="wrap page-head">
+    <a class="crumb" href="/"><span aria-hidden="true">←</span> Back to portfolio</a>
+    <img class="app-icon" src="/assets/img/sk-icon.webp" width="160" height="160" alt="Sword Knight: Puzzle War app icon">
+    <p class="eyebrow">Case study · Glitch (GlitchTech) · Studio Head</p>
+    <h1>Sword Knight: Puzzle War — D1 retention from 9.4% to 40.7% in three builds</h1>
+    <p class="page-lead">I took this game from prototype to Google Play launch, and used level-funnel and playtime data to decide what each build had to fix.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.GlitchTech.SwordsManPuzzle&amp;hl=en" target="_blank" rel="noopener">See it on Google Play <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-ghost" href="/#contact">Contact me</a>
+    </div>
+  </div>
+
+  <section class="section" aria-label="Results, build 1 to build 3">
+    <div class="wrap">
+      <ul class="stats stats-4">
+        <li class="stat stat-lead">
+          <div class="stat-top"><p class="stat-k">D1 retention</p><p class="x-chip">4.3x</p></div>
+          <p class="stat-v">40.7%</p>
+          <p class="stat-l">from 9.4% in build 1</p>
+        </li>
+        <li class="stat">
+          <div class="stat-top"><p class="stat-k">Level 2 conversion</p><p class="x-chip">2.8x</p></div>
+          <p class="stat-v">83.0%</p>
+          <p class="stat-l">from 29.6% in build 1</p>
+        </li>
+        <li class="stat">
+          <div class="stat-top"><p class="stat-k">Level 5 conversion</p><p class="x-chip">3.9x</p></div>
+          <p class="stat-v">32.1%</p>
+          <p class="stat-l">from 8.2% in build 1</p>
+        </li>
+        <li class="stat">
+          <div class="stat-top"><p class="stat-k">D1 playtime</p><p class="x-chip">3.5x</p></div>
+          <p class="stat-v">30m 48s</p>
+          <p class="stat-l">from 8m 54s in build 1</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <h2>My role</h2>
+      <p>Studio Head at Glitch. I owned the product from prototype to Google Play launch: the roadmap, build priorities, the cross-functional team (dev, art and QA) and KPI tracking.</p>
+
+      <h2>The problem</h2>
+      <p>Build 1 was losing most players before they had really seen the game. Only <strong>29.6%</strong> reached Level 2, <strong>8.2%</strong> reached Level 5, and <strong>9.4%</strong> came back the next day. Day-1 playtime was <strong>8 minutes 54 seconds</strong>. Put plainly, about 7 in 10 players left before Level 2.</p>
+
+      <h2>What the data showed</h2>
+      <p>Two numbers drove every decision: the level funnel, which shows how many players clear each level, and playtime. The funnel showed where players were quitting; playtime showed whether the ones who stayed were engaged.</p>
+      <!-- PLACEHOLDER 1: replace this block with what build 1's data actually showed -->
+      <div class="placeholder"><strong>To fill in</strong>Which levels had the steepest drop-off in build 1, and what you concluded from them.</div>
+
+      <h2>What we changed</h2>
+      <p>Three build iterations, each prioritised from that funnel and playtime data, so every build had a clear target.</p>
+      <!-- PLACEHOLDER 2: replace this block with the main changes in each build -->
+      <div class="placeholder"><strong>To fill in</strong>The main changes in build 2 and in build 3 (two to four short bullets each), and which metric each one was aimed at.</div>
+
+      <h2>Results</h2>
+      <p>Every headline metric moved the right way across the three builds.</p>
+    </div>
+
+    <div class="wrap" style="margin-top:20px">
+      <figure class="chart" style="max-width:760px">
+        <svg viewBox="0 0 560 290" role="img" aria-labelledby="chartTitle chartDesc">
+          <title id="chartTitle">Sword Knight: Puzzle War KPIs across builds 1 to 3</title>
+          <desc id="chartDesc">Line chart. D1 retention rises from 9.4% in build 1 to 40.7% in build 3. Level 2 conversion rises from 29.6% to 83.0%. Level 5 conversion rises from 8.2% to 32.1%.</desc>
+          <g class="ch-grid">
+            <line x1="60" x2="380" y1="20" y2="20"/><line x1="60" x2="380" y1="77.5" y2="77.5"/>
+            <line x1="60" x2="380" y1="135" y2="135"/><line x1="60" x2="380" y1="192.5" y2="192.5"/>
+          </g>
+          <line class="ch-base" x1="60" x2="380" y1="250" y2="250"/>
+          <g class="ch-axis" text-anchor="end">
+            <text x="50" y="24">100%</text><text x="50" y="81.5">75%</text><text x="50" y="139">50%</text>
+            <text x="50" y="196.5">25%</text><text x="50" y="254">0%</text>
+          </g>
+          <g class="ch-axis ch-x" text-anchor="middle">
+            <text x="70" y="274">Build 1</text><text x="225" y="274">Build 2</text><text x="380" y="274">Build 3</text>
+          </g>
+          <polyline class="ch-line ch-l2" points="70,181.92 225,96.59 380,59.1"/>
+          <polyline class="ch-line ch-l5" points="70,231.14 225,198.94 380,176.17"/>
+          <polyline class="ch-line ch-d1" points="70,228.38 225,189.05 380,156.39"/>
+          <g class="ch-dots ch-dots-n">
+            <circle cx="70" cy="181.92" r="4.5"/><circle cx="225" cy="96.59" r="4.5"/><circle cx="380" cy="59.1" r="4.5"/>
+            <circle cx="70" cy="231.14" r="4.5"/><circle cx="225" cy="198.94" r="4.5"/><circle cx="380" cy="176.17" r="4.5"/>
+          </g>
+          <g class="ch-dots ch-dots-a">
+            <circle cx="70" cy="228.38" r="5.5"/><circle cx="225" cy="189.05" r="5.5"/><circle cx="380" cy="156.39" r="5.5"/>
+          </g>
+          <g class="ch-lab">
+            <text class="ch-name" x="394" y="56">Level 2 conversion</text><text class="ch-val" x="394" y="73">29.6% → 83.0%</text>
+            <text class="ch-name ch-name-a" x="394" y="146">D1 retention</text><text class="ch-val" x="394" y="163">9.4% → 40.7%</text>
+            <text class="ch-name" x="394" y="192">Level 5 conversion</text><text class="ch-val" x="394" y="209">8.2% → 32.1%</text>
+          </g>
+        </svg>
+        <figcaption>In-game analytics, builds 1–3. Dashed line: Level 5 conversion.</figcaption>
+      </figure>
+
+      <div class="table-wrap" style="max-width:760px;margin-top:24px">
+        <table class="results-table">
+          <caption class="sr">Build 1 compared with build 3</caption>
+          <thead><tr><th scope="col">Metric</th><th scope="col">Build 1</th><th scope="col">Build 3</th><th scope="col">Change</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" style="font-weight:600">D1 retention</th><td>9.4%</td><td>40.7%</td><td>4.3x</td></tr>
+            <tr><th scope="row" style="font-weight:600">Level 2 conversion</th><td>29.6%</td><td>83.0%</td><td>2.8x</td></tr>
+            <tr><th scope="row" style="font-weight:600">Level 5 conversion</th><td>8.2%</td><td>32.1%</td><td>3.9x</td></tr>
+            <tr><th scope="row" style="font-weight:600">D1 playtime</th><td>8m 54s</td><td>30m 48s</td><td>3.5x</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="wrap prose" style="margin-top:36px">
+      <h2>The game</h2>
+      <p>Connect matching tiles to summon knights and fight back the rot army — live on Google Play.</p>
+    </div>
+    <div class="wrap" style="margin-top:16px">
+      <div class="shots-wide">
+        <img src="/assets/img/sk-shot1.webp" width="300" height="534" loading="lazy" alt="Sword Knight screenshot: protect your crops, versus battle on a tile board">
+        <img src="/assets/img/sk-shot2.webp" width="300" height="534" loading="lazy" alt="Sword Knight screenshot: connect matching tiles to summon knights">
+        <img src="/assets/img/sk-shot3.webp" width="300" height="534" loading="lazy" alt="Sword Knight screenshot: stop the rot army">
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-card">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Want this kind of iteration on your game?</h2>
+        <p class="contact-p">I'm looking for producer, LiveOps and game economy roles. Email is the fastest way to reach me.</p>
+        <div class="email-row">
+          <a class="email" href="mailto:hsyz2019@gmail.com">hsyz2019@gmail.com</a>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-primary" href="/cv.pdf" download="Hashaam-Shahid-Yousafzai-CV.pdf">Download CV <span class="btn-meta">PDF</span></a>
+          <a class="btn btn-ghost" href="/">See the full portfolio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <span>© 2026 Hashaam Shahid Yousafzai</span>
+    <span><a href="mailto:hsyz2019@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/hsyz/" target="_blank" rel="noopener">LinkedIn</a> · <a href="/">Portfolio</a></span>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

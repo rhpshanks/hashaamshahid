@@ -1,20 +1,18 @@
 # hashaamshahid.com
 
-Personal site for Hashaam Shahid Yousafzai, a single-page "command center" portfolio:
-game scaling and UA partnerships, game production, and operations.
+Portfolio of Hashaam Shahid Yousafzai: Studio Head / Game Producer, LiveOps & Game Economy.
+Static site (HTML, CSS, vanilla JS), no build step. Deployed on Vercel from this repo:
+every push to `main` goes live in about a minute.
 
-Static site, no build step. Deploys as-is on Vercel.
+## Files
+- `index.html`: home page (hero, case study, games, economy & LiveOps, operations, AI & web builds, experience, skills, contact)
+- `sword-knight/index.html`: full case study, served at `/sword-knight`
+- `assets/site.css`, `assets/site.js`: styles (light + dark, print layout) and small enhancements
+- `assets/img/`: optimised images (headshot, game icons and screenshots, site screenshots)
+- `og.png`: 1200x630 share card used by LinkedIn, WhatsApp, X etc.
+- `favicon.svg`, `apple-touch-icon.png`, `robots.txt`, `sitemap.xml`
+- `vercel.json`: clean URLs, redirects from retired pages, image caching
 
-## Homepage
-- `index.html`: the page (Briefing, Quest Log, Arsenal, Skill Tree, Comms)
-- `assets/hud.css`: all styles
-- `assets/hud.js`: interactions. **Edit the top of this file** to change the
-  contact email, the LinkedIn / Steam / X links (empty links stay hidden), and
-  the mission briefing text shown in the modal.
-- `assets/portrait.png`: add your cel-shaded portrait here (about 800 x 920 px).
-  Until it exists, the frame shows an HS monogram.
-
-## Older pages (not linked from the homepage)
-- `casestudies/`, `pricing/`, `about/`: earlier automation-services pages,
-  using `style.css`, `site.js` and `bot.js`
-- `flow/`: Faucet & Sink, a game economy simulator
+## To do
+- Add your CV as `cv.pdf` in this folder (the Download CV buttons point to it)
+- Fill the two "To fill in" boxes in `sword-knight/index.html`
